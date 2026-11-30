@@ -42,7 +42,7 @@
       "jersey_first_team_nt": "20",
       "jersey_u21_nt": null,
       "match_confidence": "alta",
-      "match_note": "Nome e maglia (20) coincidono — su Sofascore la trascrizione è \"Al Jaaferi\" anziché \"Al Jafari\", per questo la prima ricerca non l'aveva trovato. 6 presenze in First Division League 25/26.",
+      "match_note": "Nome e maglia (20) coincidono — su Sofascore la trascrizione è \"Al Jaaferi\" anziché \"Al Jafari\", per questo la prima ricerca non l'aveva trovato. 6 presenze in First Division League 25/26. Link Sofascore indicato manualmente da Matteo (app locale) il 2026-11-30.",
       "match_status": "matched",
       "name": "Abdulelah Al Jafari",
       "official_id": null,
@@ -170,7 +170,7 @@
       "jersey_first_team_nt": "88",
       "jersey_u21_nt": null,
       "match_confidence": "alta",
-      "match_note": "Nome e maglia (88) coincidono (esiste un secondo profilo Sofascore duplicato senza statistiche, scartato). 3 presenze in First Division League 26/27.",
+      "match_note": "Nome e maglia (88) coincidono (esiste un secondo profilo Sofascore duplicato senza statistiche, scartato). 3 presenze in First Division League 26/27. Link Transfermarkt indicato manualmente da Matteo (app locale) il 2026-11-30.",
       "match_status": "matched",
       "name": "SAUD HADDAD",
       "official_id": null,
@@ -181,7 +181,7 @@
       "transfermarkt_id": "1509556",
       "year_of_birth": 2006,
       "id": "al-faisaly-saud-haddad",
-      "tm_match_status": "auto",
+      "tm_match_status": "manuale",
       "tm_candidates": []
     },
     {
@@ -247,7 +247,7 @@
       "jersey_first_team_nt": "24",
       "jersey_u21_nt": null,
       "match_confidence": "alta",
-      "match_note": "Nome e maglia (24) coincidono — su Sofascore la trascrizione è \"Mahdi Al Obod\" (segnalato da Matteo). Convocato stabilmente in prima squadra: 11 presenze in Saudi Pro League 25/26. Squadra Sofascore letta dalla scheda del giocatore il 2026-09-05: Al-Fateh (id 56023). Club cambiato dalla lista \"NT U23 rendimento.csv\" il 2026-11-30: da AL FATEH U21 a AL FATEH.",
+      "match_note": "Nome e maglia (24) coincidono — su Sofascore la trascrizione è \"Mahdi Al Obod\" (segnalato da Matteo). Convocato stabilmente in prima squadra: 11 presenze in Saudi Pro League 25/26. Squadra Sofascore letta dalla scheda del giocatore il 2026-09-05: Al-Fateh (id 56023). Club cambiato dalla lista \"NT U23 rendimento.csv\" il 2026-11-30: da AL FATEH U21 a AL FATEH. Link Sofascore indicato manualmente da Matteo (app locale) il 2026-11-30.",
       "match_status": "matched",
       "name": "Mahadi Al Obood",
       "official_id": null,
@@ -1689,18 +1689,21 @@
       "club": "AL HAJER",
       "jersey_first_team_nt": "12",
       "jersey_u21_nt": null,
-      "match_confidence": "bassa",
-      "match_note": "Aggiunto dalla lista \"NT U23 rendimento.csv\" il 2026-11-25. Nessun collegamento a Sofascore ancora: incolla il link della scheda dalla pagina del giocatore.",
-      "match_status": "non_trovato",
+      "match_confidence": "alta",
+      "match_note": "Aggiunto dalla lista \"NT U23 rendimento.csv\" il 2026-11-25. Nessun collegamento a Sofascore ancora: incolla il link della scheda dalla pagina del giocatore. Link Sofascore indicato manualmente da Matteo (app locale) il 2026-11-30. Squadra Sofascore letta dalla scheda del giocatore il 2026-11-30: Hajer (id 56029).",
+      "match_status": "matched",
       "name": "Abdullah Al-Dossary",
       "official_id": null,
       "role": "DIF EST",
       "sofascore_name": null,
-      "sofascore_player_id": null,
-      "sofascore_team_id": null,
+      "sofascore_player_id": 2031043,
+      "sofascore_team_id": 56029,
       "transfermarkt_id": null,
       "year_of_birth": 2005,
-      "id": "al-hajer-abdullah-al-dossary"
+      "id": "al-hajer-abdullah-al-dossary",
+      "sofascore_team_name": "Hajer",
+      "tm_match_status": "da_confermare",
+      "tm_candidates": []
     },
     {
       "club": "AL JEEL",
@@ -1746,52 +1749,61 @@
       "club": "Al Raed",
       "jersey_first_team_nt": "2",
       "jersey_u21_nt": null,
-      "match_confidence": "bassa",
-      "match_note": "Aggiunto dalla lista \"NT U23 rendimento.csv\" il 2026-11-25. Nessun collegamento a Sofascore ancora: incolla il link della scheda dalla pagina del giocatore.",
-      "match_status": "non_trovato",
+      "match_confidence": "alta",
+      "match_note": "Aggiunto dalla lista \"NT U23 rendimento.csv\" il 2026-11-25. Nessun collegamento a Sofascore ancora: incolla il link della scheda dalla pagina del giocatore. Link Sofascore indicato manualmente da Matteo (app locale) il 2026-11-30. Squadra Sofascore letta dalla scheda del giocatore il 2026-11-30: Al Raed (id 56031).",
+      "match_status": "matched",
       "name": "Tamim Al Shuqayra",
       "official_id": null,
       "role": "DIF EST",
       "sofascore_name": null,
-      "sofascore_player_id": null,
-      "sofascore_team_id": null,
+      "sofascore_player_id": 2148767,
+      "sofascore_team_id": 56031,
       "transfermarkt_id": null,
       "year_of_birth": 2007,
-      "id": "al-raed-tamim-al-shuqayra"
+      "id": "al-raed-tamim-al-shuqayra",
+      "sofascore_team_name": "Al Raed",
+      "tm_match_status": "da_confermare",
+      "tm_candidates": []
     },
     {
       "club": "Al Tai",
       "jersey_first_team_nt": "29",
       "jersey_u21_nt": null,
-      "match_confidence": "bassa",
-      "match_note": "Aggiunto dalla lista \"NT U23 rendimento.csv\" il 2026-11-25. Nessun collegamento a Sofascore ancora: incolla il link della scheda dalla pagina del giocatore.",
-      "match_status": "non_trovato",
+      "match_confidence": "alta",
+      "match_note": "Aggiunto dalla lista \"NT U23 rendimento.csv\" il 2026-11-25. Nessun collegamento a Sofascore ancora: incolla il link della scheda dalla pagina del giocatore. Link Sofascore indicato manualmente da Matteo (app locale) il 2026-11-30. Squadra Sofascore letta dalla scheda del giocatore il 2026-11-30: Al Tai (id 168072).",
+      "match_status": "matched",
       "name": "Saleh Al Shammari",
       "official_id": null,
       "role": "CENT",
       "sofascore_name": null,
-      "sofascore_player_id": null,
-      "sofascore_team_id": null,
+      "sofascore_player_id": 2268803,
+      "sofascore_team_id": 168072,
       "transfermarkt_id": null,
       "year_of_birth": 2006,
-      "id": "al-tai-saleh-al-shammari"
+      "id": "al-tai-saleh-al-shammari",
+      "sofascore_team_name": "Al Tai",
+      "tm_match_status": "da_confermare",
+      "tm_candidates": []
     },
     {
       "club": "Al Tai",
       "jersey_first_team_nt": "16",
       "jersey_u21_nt": null,
-      "match_confidence": "bassa",
-      "match_note": "Aggiunto dalla lista \"NT U23 rendimento.csv\" il 2026-11-25. Nessun collegamento a Sofascore ancora: incolla il link della scheda dalla pagina del giocatore.",
-      "match_status": "non_trovato",
+      "match_confidence": "alta",
+      "match_note": "Aggiunto dalla lista \"NT U23 rendimento.csv\" il 2026-11-25. Nessun collegamento a Sofascore ancora: incolla il link della scheda dalla pagina del giocatore. Link Sofascore indicato manualmente da Matteo (app locale) il 2026-11-30. Squadra Sofascore letta dalla scheda del giocatore il 2026-11-30: Al Tai (id 168072).",
+      "match_status": "matched",
       "name": "Sabr Al Shammari",
       "official_id": null,
       "role": "ATT CEN",
       "sofascore_name": null,
-      "sofascore_player_id": null,
-      "sofascore_team_id": null,
+      "sofascore_player_id": 2268801,
+      "sofascore_team_id": 168072,
       "transfermarkt_id": null,
       "year_of_birth": 2006,
-      "id": "al-tai-sabr-al-shammari"
+      "id": "al-tai-sabr-al-shammari",
+      "sofascore_team_name": "Al Tai",
+      "tm_match_status": "da_confermare",
+      "tm_candidates": []
     },
     {
       "club": "AL ULA",
@@ -2344,7 +2356,7 @@
       "player_id": "al-diriyah-abdulelah-al-jafari",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [],
       "other_absent": []
     },
@@ -2581,7 +2593,7 @@
       "player_id": "al-faisaly-saud-haddad",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251995,
@@ -2983,7 +2995,7 @@
       "player_id": "al-fateh-abdulaziz-al-fawaz",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16252001,
@@ -3214,7 +3226,7 @@
       "player_id": "al-fateh-abdulaziz-al-suwailem",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16252001,
@@ -3433,7 +3445,7 @@
       "player_id": "al-ittihad-mohammed-barnawi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16623315,
@@ -3716,7 +3728,7 @@
       "player_id": "al-ittihad-mohammed-fallatah",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251992,
@@ -3947,7 +3959,7 @@
       "player_id": "al-khaleej-thamer-al-khaibri",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16875514,
@@ -4150,7 +4162,7 @@
       "player_id": "al-kholood-hamed-al-shanqity",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251989,
@@ -4433,7 +4445,7 @@
       "player_id": "al-kholood-yazan-madani",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251989,
@@ -4664,7 +4676,7 @@
       "player_id": "al-fayha-u21-ali-al-hussain",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 10:00.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251988,
@@ -4895,7 +4907,7 @@
       "player_id": "al-hazem-u21-yazan-al-ruwaili",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 10:00.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251999,
@@ -5126,7 +5138,7 @@
       "player_id": "al-ittihad-u21-talal-haji",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [],
       "other_absent": []
     },
@@ -5292,7 +5304,7 @@
       "player_id": "al-nassr-u21-awad-aman",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251986,
@@ -5515,7 +5527,7 @@
       "player_id": "al-okhdood-saud-salem",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251996,
@@ -5698,7 +5710,7 @@
       "player_id": "al-quadisiah-u21-ahmed-al-siyahi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16863572,
@@ -5933,7 +5945,7 @@
       "player_id": "al-quadisiah-u21-ammar-al-yuhaibi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251993,
@@ -6164,7 +6176,7 @@
       "player_id": "al-quadisiah-u21-eyad-housa",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251993,
@@ -6459,7 +6471,7 @@
       "player_id": "al-quadisiah-u21-sultan-harun",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251993,
@@ -6996,7 +7008,7 @@
       "player_id": "al-shabab-u21-abdulaziz-al-hadhood",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251994,
@@ -7167,7 +7179,7 @@
       "player_id": "al-shabab-u21-abdullah-majed",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [],
       "other_absent": []
     },
@@ -7333,7 +7345,7 @@
       "player_id": "al-taawoun-u21-abdulrahman-al-ghamdi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16875514,
@@ -7540,7 +7552,7 @@
       "player_id": "al-ula-aseel-abdulrazzaq",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [],
       "other_absent": []
     },
@@ -7694,7 +7706,7 @@
       "player_id": "al-zulfi-saud-al-tumbukti",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251987,
@@ -7877,7 +7889,7 @@
       "player_id": "neom-u21-khalid-al-rammah",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251995,
@@ -8124,7 +8136,7 @@
       "player_id": "neom-u21-mohammed-al-hakim",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 17362916,
@@ -8339,7 +8351,7 @@
       "player_id": "al-ettifaq-u21-abdullah-ziyad-al-ghamdi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 17497563,
@@ -8510,7 +8522,7 @@
       "player_id": "al-ettifaq-u21-awad-dahal",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16875514,
@@ -8725,7 +8737,7 @@
       "player_id": "al-ettifaq-u21-jalal-al-salem",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 10:00.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [],
       "other_absent": []
     },
@@ -8891,7 +8903,7 @@
       "player_id": "al-fateh-u21-mahadi-al-obood",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 10:00.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [],
       "other_absent": []
     },
@@ -9045,7 +9057,7 @@
       "player_id": "al-hilal-u21-meshal-al-dawoud",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [],
       "other_absent": []
     },
@@ -9199,7 +9211,7 @@
       "player_id": "al-hilal-u21-mohammed-al-sournouk",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 10:00."
+      "note": "Aggiornato in locale il 2026-11-30 12:59."
     },
     "al-hilal-u21-saad-al-mutairi__2026-27": {
       "matches": [
@@ -9542,7 +9554,7 @@
       "player_id": "al-hilal-u21-sabri-dahal",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 10:00.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251991,
@@ -9825,7 +9837,7 @@
       "player_id": "al-riyadh-u21-sultan-al-essa",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251987,
@@ -10056,7 +10068,7 @@
       "player_id": "al-nassr-u21-saad-haqawi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251986,
@@ -10287,7 +10299,7 @@
       "player_id": "al-taawoun-u21-turki-al-shaifan",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [],
       "other_absent": []
     },
@@ -10941,7 +10953,7 @@
       "player_id": "al-nassr-u21-rakan-ghamdi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251986,
@@ -11160,7 +11172,7 @@
       "player_id": "al-hilal-u21-rayan-al-ghamdi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 10:00.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [],
       "other_absent": []
     },
@@ -11314,7 +11326,7 @@
       "player_id": "al-jabalin-yazeed-al-rushaidan",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251990,
@@ -11485,7 +11497,7 @@
       "player_id": "jeddah-saad-nader-al-rashed",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251989,
@@ -11656,7 +11668,7 @@
       "player_id": "al-orobah-rayan-al-hazmi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251997,
@@ -11827,7 +11839,7 @@
       "player_id": "al-orobah-faris-al-zubaidi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251997,
@@ -11998,7 +12010,7 @@
       "player_id": "al-orobah-mohammed-nizar",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251997,
@@ -12169,7 +12181,7 @@
       "player_id": "al-orobah-raed-faraj",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251997,
@@ -12328,7 +12340,7 @@
       "player_id": "al-ula-yousef-al-honaifesh",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16252001,
@@ -12487,7 +12499,7 @@
       "player_id": "hajer-basil-al-numayr",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [],
       "other_absent": []
     },
@@ -12641,7 +12653,7 @@
       "player_id": "al-adalah-jasim-al-bashah",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251988,
@@ -12812,7 +12824,7 @@
       "player_id": "al-adalah-ali-al-abbad",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251988,
@@ -12971,7 +12983,7 @@
       "player_id": "al-jeel-bader-al-saad",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [],
       "other_absent": []
     },
@@ -13113,7 +13125,7 @@
       "player_id": "al-jeel-ali-kaabi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50."
+      "note": "Aggiornato in locale il 2026-11-30 12:59."
     },
     "al-tai-muhannad-al-harthi__2026-27": {
       "matches": [
@@ -13265,7 +13277,7 @@
       "player_id": "al-tai-muhannad-al-harthi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251993,
@@ -13436,7 +13448,7 @@
       "player_id": "al-raed-meshari-al-oufi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [],
       "other_absent": []
     },
@@ -13602,7 +13614,7 @@
       "player_id": "damac-fc-jawad-alhassan",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251998,
@@ -14232,7 +14244,7 @@
       "player_id": "al-raed-u21-samer-al-marwani",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [],
       "other_absent": []
     },
@@ -14395,7 +14407,7 @@
       "player_id": "abha-nawaf-al-ghulaimish",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [],
       "other_absent": []
     },
@@ -14549,7 +14561,7 @@
       "player_id": "al-taawoun-u21-abdulmalik-al-harbi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [
         {
           "event_id": 16251990,
@@ -14708,7 +14720,7 @@
       "player_id": "al-jeel-ahmed-kaabi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [],
       "other_absent": []
     },
@@ -14850,7 +14862,645 @@
       "player_id": "al-jeel-osama-al-jawhar",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-11-30 09:50.",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
+      "other_matches": [],
+      "other_absent": []
+    },
+    "al-hajer-abdullah-al-dossary__2026-27": {
+      "matches": [
+        {
+          "event_id": 16651970,
+          "date": "2026-08-23",
+          "opponent": "Jeddah",
+          "home_away": "home",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16651983,
+          "date": "2026-08-28",
+          "opponent": "Al Raed",
+          "home_away": "away",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16651995,
+          "date": "2026-09-02",
+          "opponent": "Al Anwar",
+          "home_away": "home",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16651999,
+          "date": "2026-09-08",
+          "opponent": "Al Zulfi",
+          "home_away": "away",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652006,
+          "date": "2026-09-13",
+          "opponent": "Al Jabalin",
+          "home_away": "home",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652026,
+          "date": "2026-09-20",
+          "opponent": "Al-Jeel",
+          "home_away": "away",
+          "status": "panchina",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652036,
+          "date": "2026-10-20",
+          "opponent": "Al-Najma SC",
+          "home_away": "home",
+          "status": "titolare",
+          "minutes": 45,
+          "rating": 6.5,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652045,
+          "date": "2026-10-26",
+          "opponent": "Al Bukayriyah",
+          "home_away": "away",
+          "status": "titolare",
+          "minutes": 45,
+          "rating": 6.3,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652054,
+          "date": "2026-11-01",
+          "opponent": "Al Ula",
+          "home_away": "home",
+          "status": "panchina",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652063,
+          "date": "2026-11-07",
+          "opponent": "Al Jandal",
+          "home_away": "away",
+          "status": "panchina",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652077,
+          "date": "2026-11-24",
+          "opponent": "Al Tai",
+          "home_away": "home",
+          "status": "subentrato",
+          "minutes": 1,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        }
+      ],
+      "player_id": "al-hajer-abdullah-al-dossary",
+      "season": "2026-27",
+      "source": "sofascore_event_lineups_local",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
+      "other_matches": [],
+      "other_absent": []
+    },
+    "al-raed-tamim-al-shuqayra__2026-27": {
+      "matches": [
+        {
+          "event_id": 16651369,
+          "date": "2026-08-22",
+          "opponent": "Al Orobah",
+          "home_away": "away",
+          "status": "panchina",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16651983,
+          "date": "2026-08-28",
+          "opponent": "Hajer",
+          "home_away": "home",
+          "status": "panchina",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16651994,
+          "date": "2026-09-02",
+          "opponent": "Al Ula",
+          "home_away": "away",
+          "status": "panchina",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652003,
+          "date": "2026-09-09",
+          "opponent": "Al-Jeel",
+          "home_away": "home",
+          "status": "panchina",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652012,
+          "date": "2026-09-14",
+          "opponent": "Al-Najma SC",
+          "home_away": "away",
+          "status": "panchina",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652019,
+          "date": "2026-09-19",
+          "opponent": "Al Zulfi",
+          "home_away": "away",
+          "status": "panchina",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652024,
+          "date": "2026-10-14",
+          "opponent": "Jeddah",
+          "home_away": "home",
+          "status": "titolare",
+          "minutes": 89,
+          "rating": 7.4,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652035,
+          "date": "2026-10-19",
+          "opponent": "Al-Saqer",
+          "home_away": "home",
+          "status": "titolare",
+          "minutes": 72,
+          "rating": 6.1,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652052,
+          "date": "2026-10-28",
+          "opponent": "Al Jabalin",
+          "home_away": "away",
+          "status": "titolare",
+          "minutes": 90,
+          "rating": 6.9,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652061,
+          "date": "2026-11-03",
+          "opponent": "Al Wehda",
+          "home_away": "home",
+          "status": "titolare",
+          "minutes": 84,
+          "rating": 6.5,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652067,
+          "date": "2026-11-08",
+          "opponent": "Al Tai",
+          "home_away": "away",
+          "status": "titolare",
+          "minutes": 90,
+          "rating": 7.0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652071,
+          "date": "2026-11-24",
+          "opponent": "Al-Okhdood",
+          "home_away": "home",
+          "status": "titolare",
+          "minutes": 90,
+          "rating": 6.9,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        }
+      ],
+      "player_id": "al-raed-tamim-al-shuqayra",
+      "season": "2026-27",
+      "source": "sofascore_event_lineups_local",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
+      "other_matches": [
+        {
+          "event_id": 16251991,
+          "date": "2026-08-17",
+          "kind": "coppa",
+          "competition": "King's Cup",
+          "friendly": false,
+          "team": "Al Raed",
+          "opponent": "Al-Hilal",
+          "home_away": "home",
+          "status": "panchina",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        }
+      ],
+      "other_absent": []
+    },
+    "al-tai-sabr-al-shammari__2026-27": {
+      "matches": [
+        {
+          "event_id": 16651366,
+          "date": "2026-08-22",
+          "opponent": "Al-Okhdood",
+          "home_away": "home",
+          "status": "panchina",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16651974,
+          "date": "2026-08-26",
+          "opponent": "Al Adalah",
+          "home_away": "away",
+          "status": "panchina",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16651987,
+          "date": "2026-08-31",
+          "opponent": "Al Jandal",
+          "home_away": "home",
+          "status": "panchina",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652002,
+          "date": "2026-09-08",
+          "opponent": "Al Anwar",
+          "home_away": "away",
+          "status": "subentrato",
+          "minutes": 1,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652008,
+          "date": "2026-09-13",
+          "opponent": "Al Zulfi",
+          "home_away": "home",
+          "status": "panchina",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652017,
+          "date": "2026-09-18",
+          "opponent": "Al Bukayriyah",
+          "home_away": "home",
+          "status": "panchina",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652029,
+          "date": "2026-10-12",
+          "opponent": "Al Wehda",
+          "home_away": "away",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652033,
+          "date": "2026-10-19",
+          "opponent": "Damac FC",
+          "home_away": "away",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652047,
+          "date": "2026-10-27",
+          "opponent": "Jeddah",
+          "home_away": "home",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652060,
+          "date": "2026-11-01",
+          "opponent": "Al-Saqer",
+          "home_away": "away",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652067,
+          "date": "2026-11-08",
+          "opponent": "Al Raed",
+          "home_away": "home",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652077,
+          "date": "2026-11-24",
+          "opponent": "Hajer",
+          "home_away": "away",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        }
+      ],
+      "player_id": "al-tai-sabr-al-shammari",
+      "season": "2026-27",
+      "source": "sofascore_event_lineups_local",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
+      "other_matches": [
+        {
+          "event_id": 16251993,
+          "date": "2026-08-17",
+          "kind": "coppa",
+          "competition": "King's Cup",
+          "friendly": false,
+          "team": "Al Tai",
+          "opponent": "Al-Qadsiah",
+          "home_away": "home",
+          "status": "subentrato",
+          "minutes": 45,
+          "rating": 6.7,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        }
+      ],
+      "other_absent": []
+    },
+    "al-tai-saleh-al-shammari__2026-27": {
+      "matches": [
+        {
+          "event_id": 16651366,
+          "date": "2026-08-22",
+          "opponent": "Al-Okhdood",
+          "home_away": "home",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16651974,
+          "date": "2026-08-26",
+          "opponent": "Al Adalah",
+          "home_away": "away",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16651987,
+          "date": "2026-08-31",
+          "opponent": "Al Jandal",
+          "home_away": "home",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652002,
+          "date": "2026-09-08",
+          "opponent": "Al Anwar",
+          "home_away": "away",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652008,
+          "date": "2026-09-13",
+          "opponent": "Al Zulfi",
+          "home_away": "home",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652017,
+          "date": "2026-09-18",
+          "opponent": "Al Bukayriyah",
+          "home_away": "home",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652029,
+          "date": "2026-10-12",
+          "opponent": "Al Wehda",
+          "home_away": "away",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652033,
+          "date": "2026-10-19",
+          "opponent": "Damac FC",
+          "home_away": "away",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652047,
+          "date": "2026-10-27",
+          "opponent": "Jeddah",
+          "home_away": "home",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652060,
+          "date": "2026-11-01",
+          "opponent": "Al-Saqer",
+          "home_away": "away",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652067,
+          "date": "2026-11-08",
+          "opponent": "Al Raed",
+          "home_away": "home",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 16652077,
+          "date": "2026-11-24",
+          "opponent": "Hajer",
+          "home_away": "away",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        }
+      ],
+      "player_id": "al-tai-saleh-al-shammari",
+      "season": "2026-27",
+      "source": "sofascore_event_lineups_local",
+      "note": "Aggiornato in locale il 2026-11-30 12:59.",
       "other_matches": [],
       "other_absent": []
     }
@@ -15989,22 +16639,114 @@
       "red": 0,
       "avg_rating": 6.52,
       "source": "Sofascore (aggiornamento locale, 2026-27)"
+    },
+    "al-hajer-abdullah-al-dossary__2026-27": {
+      "appearances": 3,
+      "minutes": 91,
+      "goals": 0,
+      "yellow": 0,
+      "red": 0,
+      "avg_rating": 6.4,
+      "source": "Sofascore (aggiornamento locale, 2026-27)"
+    },
+    "al-hajer-abdullah-al-dossary__2024-25": {
+      "appearances": 15,
+      "minutes": 555,
+      "goals": 0,
+      "yellow": 2,
+      "red": 0,
+      "avg_rating": 6.37,
+      "source": "Sofascore (First Division League 2024-25)"
+    },
+    "al-raed-tamim-al-shuqayra__2026-27": {
+      "appearances": 6,
+      "minutes": 515,
+      "goals": 0,
+      "yellow": 0,
+      "red": 0,
+      "avg_rating": 6.8,
+      "source": "Sofascore (aggiornamento locale, 2026-27)"
+    },
+    "al-raed-tamim-al-shuqayra__2025-26": {
+      "appearances": 10,
+      "minutes": 205,
+      "goals": 0,
+      "yellow": 0,
+      "red": 0,
+      "avg_rating": 6.64,
+      "source": "Sofascore (First Division League 2025-26)"
+    },
+    "al-raed-tamim-al-shuqayra__2024-25": {
+      "appearances": 1,
+      "minutes": 1,
+      "goals": 0,
+      "yellow": 0,
+      "red": 0,
+      "avg_rating": null,
+      "source": "Sofascore (Saudi Pro League 2024-25)"
+    },
+    "al-tai-sabr-al-shammari__2026-27": {
+      "appearances": 1,
+      "minutes": 1,
+      "goals": 0,
+      "yellow": 0,
+      "red": 0,
+      "avg_rating": null,
+      "source": "Sofascore (aggiornamento locale, 2026-27)"
+    },
+    "al-tai-saleh-al-shammari__2026-27": {
+      "appearances": 0,
+      "minutes": 0,
+      "goals": 0,
+      "yellow": 0,
+      "red": 0,
+      "avg_rating": null,
+      "source": "Sofascore (aggiornamento locale, 2026-27)"
+    },
+    "al-tai-saleh-al-shammari__2025-26": {
+      "appearances": 5,
+      "minutes": 100,
+      "goals": 0,
+      "yellow": 0,
+      "red": 0,
+      "avg_rating": 6.53,
+      "source": "Sofascore (First Division League 2025-26)"
     }
   },
   "meta": {
     "last_official_update": null,
     "last_sofascore_update": "2026-11-30",
     "last_transfermarkt_update": "2026-11-30",
-    "last_update_note": "Aggiornamento locale del solo giocatore 20 giocatori selezionati (stagione 2026-27): dati aggiornati. Totali aggiornati anche per 9 stagioni passate (2025-26, 2024-25). 35 formazioni condivise tra compagni.",
+    "last_update_note": "Aggiornamento locale: stagione corrente (2026-27) rinfrescata per 61 giocatori con match confermato. Aggiornamento veloce: 860 partite gia' salvate riusate, 25 formazioni condivise tra compagni.",
     "last_update_errors": [
       "al-ahli-u21-salem-abdullah: partita di coppa/nazionale 16698909 non recuperata (HTTP 404)",
       "al-ahli-u21-salem-abdullah: nessuna partita di campionato trovata per la stagione 2026-27 (dati esistenti lasciati intatti).",
-      "al-ettifaq-u21-abudullah-al-bishi: nessuna stagione passata di campionato su Sofascore.",
+      "al-diriyah-abdulelah-al-jafari: partita del 2026-09-10 contro Abha esclusa (Postponed).",
+      "al-diriyah-abdulelah-al-jafari: partita del 2026-11-20 contro Al-Hilal esclusa (Postponed).",
+      "al-diriyah-abdulelah-al-jafari: partita del 2026-11-26 contro Al-Fayha esclusa (Postponed).",
+      "al-ettifaq-u21-abdullah-ziyad-al-ghamdi: partita del 2026-10-20 contro Al-Ittihad esclusa (Postponed).",
+      "al-ettifaq-u21-abdullah-ziyad-al-ghamdi: partita del 2026-11-20 contro Al-Shabab esclusa (Postponed).",
+      "al-ettifaq-u21-abdullah-ziyad-al-ghamdi: partita del 2026-11-26 contro Al-Hazem esclusa (Postponed).",
       "al-ettifaq-u21-abudullah-al-bishi: nessuna partita di campionato trovata per la stagione 2026-27 (dati esistenti lasciati intatti).",
+      "al-ettifaq-u21-awad-dahal: partita del 2026-09-10 contro Al-Kholood esclusa (Postponed).",
+      "al-ettifaq-u21-awad-dahal: partita del 2026-10-16 contro Al-Hilal esclusa (Postponed).",
+      "al-ettifaq-u21-awad-dahal: partita del 2026-11-20 contro Al-Hazem esclusa (Postponed).",
+      "al-ettifaq-u21-awad-dahal: partita del 2026-11-26 contro Abha esclusa (Postponed).",
       "al-ettifaq-u21-jalal-al-salem: partita di coppa/nazionale 16698807 non recuperata (HTTP 404)",
       "al-ettifaq-u21-jalal-al-salem: partita del 2026-10-20 contro Al-Ittihad esclusa (Postponed).",
       "al-ettifaq-u21-jalal-al-salem: partita del 2026-11-20 contro Al-Shabab esclusa (Postponed).",
       "al-ettifaq-u21-jalal-al-salem: partita del 2026-11-26 contro Al-Hazem esclusa (Postponed).",
+      "al-faisaly-moyad-saleem: elenco partite non recuperato (HTTP 404)",
+      "al-faisaly-saud-haddad: partita del 2026-10-11 contro Abha esclusa (Postponed).",
+      "al-faisaly-saud-haddad: partita del 2026-11-20 contro Al-Ahli esclusa (Postponed).",
+      "al-faisaly-saud-haddad: partita del 2026-11-26 contro Al-Khaleej esclusa (Postponed).",
+      "al-faisaly-wael-kadan: elenco partite non recuperato (HTTP 404)",
+      "al-fateh-abdulaziz-al-fawaz: partita del 2026-09-10 contro Neom SC esclusa (Postponed).",
+      "al-fateh-abdulaziz-al-fawaz: partita del 2026-11-20 contro Al-Fayha esclusa (Postponed).",
+      "al-fateh-abdulaziz-al-fawaz: partita del 2026-11-26 contro Al-Qadsiah esclusa (Postponed).",
+      "al-fateh-abdulaziz-al-suwailem: partita del 2026-09-10 contro Neom SC esclusa (Postponed).",
+      "al-fateh-abdulaziz-al-suwailem: partita del 2026-11-20 contro Al-Fayha esclusa (Postponed).",
+      "al-fateh-abdulaziz-al-suwailem: partita del 2026-11-26 contro Al-Qadsiah esclusa (Postponed).",
       "al-fateh-u21-mahadi-al-obood: partita del 2026-09-10 contro Neom SC esclusa (Postponed).",
       "al-fateh-u21-mahadi-al-obood: partita del 2026-11-20 contro Al-Fayha esclusa (Postponed).",
       "al-fateh-u21-mahadi-al-obood: partita del 2026-11-26 contro Al-Qadsiah esclusa (Postponed).",
@@ -16012,17 +16754,18 @@
       "al-fateh-u21-mahmoud-al-burayh: nessuna partita di campionato trovata per la stagione 2026-27 (dati esistenti lasciati intatti).",
       "al-fayha-u21-ali-al-hussain: partita del 2026-11-20 contro Al-Fateh esclusa (Postponed).",
       "al-fayha-u21-ali-al-hussain: partita del 2026-11-26 contro Diriyah esclusa (Postponed).",
-      "al-hazem-u21-adnan-al-bishri: nessuna stagione passata di campionato su Sofascore.",
       "al-hazem-u21-adnan-al-bishri: elenco partite non recuperato (HTTP 404)",
-      "al-hazem-u21-khalid-abduljawad: nessuna stagione passata di campionato su Sofascore.",
       "al-hazem-u21-khalid-abduljawad: nessuna partita di campionato trovata per la stagione 2026-27 (dati esistenti lasciati intatti).",
-      "al-hazem-u21-yazan-al-ruwaili: nessuna stagione passata di campionato su Sofascore.",
       "al-hazem-u21-yazan-al-ruwaili: partita del 2026-11-20 contro Al-Riyadh esclusa (Postponed).",
       "al-hazem-u21-yazan-al-ruwaili: partita del 2026-11-26 contro Al-Ettifaq esclusa (Postponed).",
       "al-hilal-u21-abdulaziz-jarmosh: stagioni passate non recuperate (HTTP 404)",
       "al-hilal-u21-abdulaziz-jarmosh: nessuna partita di campionato trovata per la stagione 2026-27 (dati esistenti lasciati intatti).",
       "al-hilal-u21-ibrahim-hamlan: stagioni passate non recuperate (HTTP 404)",
       "al-hilal-u21-ibrahim-hamlan: nessuna partita di campionato trovata per la stagione 2026-27 (dati esistenti lasciati intatti).",
+      "al-hilal-u21-meshal-al-dawoud: stagioni passate non recuperate (HTTP 404)",
+      "al-hilal-u21-meshal-al-dawoud: partita del 2026-10-16 contro Al-Riyadh esclusa (Postponed).",
+      "al-hilal-u21-meshal-al-dawoud: partita del 2026-11-20 contro Diriyah esclusa (Postponed).",
+      "al-hilal-u21-meshal-al-dawoud: partita del 2026-11-26 contro Al-Kholood esclusa (Postponed).",
       "al-hilal-u21-mohammed-al-sournouk: stagioni passate non recuperate (HTTP 404)",
       "al-hilal-u21-mohammed-al-sournouk: partite di coppa e nazionale non recuperate (HTTP 404); quelle gia' salvate restano.",
       "al-hilal-u21-mohammed-al-sournouk: partita del 2026-10-16 contro Al-Riyadh esclusa (Postponed).",
@@ -16033,17 +16776,123 @@
       "al-hilal-u21-sabri-dahal: partita del 2026-10-16 contro Al-Riyadh esclusa (Postponed).",
       "al-hilal-u21-sabri-dahal: partita del 2026-11-20 contro Diriyah esclusa (Postponed).",
       "al-hilal-u21-sabri-dahal: partita del 2026-11-26 contro Al-Kholood esclusa (Postponed).",
-      "al-hilal-u21-saleh-barnawi: nessuna stagione passata di campionato su Sofascore.",
       "al-hilal-u21-saleh-barnawi: nessuna partita di campionato trovata per la stagione 2026-27 (dati esistenti lasciati intatti).",
-      "al-hilal-u21-turki-al-ghumayl: nessuna stagione passata di campionato su Sofascore.",
       "al-hilal-u21-turki-al-ghumayl: partita di coppa/nazionale 16698785 non recuperata (HTTP 404)",
       "al-hilal-u21-turki-al-ghumayl: partita di coppa/nazionale 16698884 non recuperata (HTTP 404)",
       "al-hilal-u21-turki-al-ghumayl: nessuna partita di campionato trovata per la stagione 2026-27 (dati esistenti lasciati intatti).",
+      "al-ittihad-mohammed-barnawi: partita del 2026-10-16 contro Al-Shabab esclusa (Postponed).",
+      "al-ittihad-mohammed-barnawi: partita del 2026-10-20 contro Al-Ettifaq esclusa (Postponed).",
+      "al-ittihad-mohammed-barnawi: partita del 2026-11-20 contro Al-Khaleej esclusa (Postponed).",
+      "al-ittihad-mohammed-barnawi: partita del 2026-11-26 contro Al-Ahli esclusa (Postponed).",
+      "al-ittihad-mohammed-fallatah: partita del 2026-10-16 contro Al-Shabab esclusa (Postponed).",
+      "al-ittihad-mohammed-fallatah: partita del 2026-10-20 contro Al-Ettifaq esclusa (Postponed).",
+      "al-ittihad-mohammed-fallatah: partita del 2026-11-20 contro Al-Khaleej esclusa (Postponed).",
+      "al-ittihad-mohammed-fallatah: partita del 2026-11-26 contro Al-Ahli esclusa (Postponed).",
       "al-ittihad-u21-abdulaziz-al-shammari: stagioni passate non recuperate (HTTP 404)",
       "al-ittihad-u21-abdulaziz-al-shammari: nessuna partita di campionato trovata per la stagione 2026-27 (dati esistenti lasciati intatti).",
-      "al-ittihad-u21-suhayb-al-hawsawi: nessuna stagione passata di campionato su Sofascore.",
+      "al-ittihad-u21-farhah-ali-al-shamrani: stagioni passate non recuperate (HTTP 404)",
+      "al-ittihad-u21-farhah-ali-al-shamrani: partite di coppa e nazionale non recuperate (HTTP 404); quelle gia' salvate restano.",
+      "al-ittihad-u21-farhah-ali-al-shamrani: nessuna partita di campionato trovata per la stagione 2026-27 (dati esistenti lasciati intatti).",
       "al-ittihad-u21-suhayb-al-hawsawi: elenco partite non recuperato (HTTP 404)",
-      "al-ittihad-u21-yassen-al-jaber: elenco partite non recuperato (HTTP 404)"
+      "al-ittihad-u21-talal-haji: partita del 2026-10-20 contro Al-Ittihad esclusa (Postponed).",
+      "al-ittihad-u21-talal-haji: partita del 2026-11-20 contro Al-Shabab esclusa (Postponed).",
+      "al-ittihad-u21-talal-haji: partita del 2026-11-26 contro Al-Hazem esclusa (Postponed).",
+      "al-ittihad-u21-yassen-al-jaber: elenco partite non recuperato (HTTP 404)",
+      "al-khaleej-thamer-al-khaibri: partita del 2026-11-20 contro Al-Ittihad esclusa (Postponed).",
+      "al-khaleej-thamer-al-khaibri: partita del 2026-11-26 contro Al Faisaly esclusa (Postponed).",
+      "al-kholood-hamed-al-shanqity: partita del 2026-09-10 contro Al-Riyadh esclusa (Postponed).",
+      "al-kholood-hamed-al-shanqity: partita del 2026-10-19 contro Abha esclusa (Postponed).",
+      "al-kholood-hamed-al-shanqity: partita del 2026-11-20 contro Neom SC esclusa (Postponed).",
+      "al-kholood-hamed-al-shanqity: partita del 2026-11-26 contro Al-Hilal esclusa (Postponed).",
+      "al-kholood-u21-rakan-bin-jamaan: elenco partite non recuperato (HTTP 404)",
+      "al-kholood-yazan-madani: partita del 2026-09-10 contro Al-Riyadh esclusa (Postponed).",
+      "al-kholood-yazan-madani: partita del 2026-10-19 contro Abha esclusa (Postponed).",
+      "al-kholood-yazan-madani: partita del 2026-11-20 contro Neom SC esclusa (Postponed).",
+      "al-kholood-yazan-madani: partita del 2026-11-26 contro Al-Hilal esclusa (Postponed).",
+      "al-nassr-u21-abdulrahman-sufyani: partita di coppa/nazionale 16857381 non recuperata (HTTP 404)",
+      "al-nassr-u21-abdulrahman-sufyani: partita di coppa/nazionale 17011387 non recuperata (HTTP 404)",
+      "al-nassr-u21-abdulrahman-sufyani: nessuna partita di campionato trovata per la stagione 2026-27 (dati esistenti lasciati intatti).",
+      "al-nassr-u21-abdulraman-al-otaibi: nessuna partita di campionato trovata per la stagione 2026-27 (dati esistenti lasciati intatti).",
+      "al-nassr-u21-awad-aman: partita del 2026-10-15 contro Al-Ahli esclusa (Postponed).",
+      "al-nassr-u21-awad-aman: partita del 2026-10-18 contro Neom SC esclusa (Postponed).",
+      "al-nassr-u21-awad-aman: partita del 2026-11-20 contro Al-Qadsiah esclusa (Postponed).",
+      "al-nassr-u21-awad-aman: partita del 2026-11-26 contro Al-Shabab esclusa (Postponed).",
+      "al-nassr-u21-bassam-abdullah-hazazi: elenco partite non recuperato (HTTP 404)",
+      "al-nassr-u21-rakan-ghamdi: partita del 2026-10-15 contro Al-Ahli esclusa (Postponed).",
+      "al-nassr-u21-rakan-ghamdi: partita del 2026-10-18 contro Neom SC esclusa (Postponed).",
+      "al-nassr-u21-rakan-ghamdi: partita del 2026-11-20 contro Al-Qadsiah esclusa (Postponed).",
+      "al-nassr-u21-rakan-ghamdi: partita del 2026-11-26 contro Al-Shabab esclusa (Postponed).",
+      "al-nassr-u21-saad-haqawi: partita del 2026-10-15 contro Al-Ahli esclusa (Postponed).",
+      "al-nassr-u21-saad-haqawi: partita del 2026-10-18 contro Neom SC esclusa (Postponed).",
+      "al-nassr-u21-saad-haqawi: partita del 2026-11-20 contro Al-Qadsiah esclusa (Postponed).",
+      "al-nassr-u21-saad-haqawi: partita del 2026-11-26 contro Al-Shabab esclusa (Postponed).",
+      "al-okhdood-saud-salem: partita del 2026-10-26 contro Al Anwar esclusa (Postponed).",
+      "al-quadisiah-u21-ahmed-al-siyahi: partita del 2026-11-20 contro Al-Nassr esclusa (Postponed).",
+      "al-quadisiah-u21-ahmed-al-siyahi: partita del 2026-11-26 contro Al-Fateh esclusa (Postponed).",
+      "al-quadisiah-u21-ammar-al-yuhaibi: partita del 2026-09-10 contro Diriyah esclusa (Postponed).",
+      "al-quadisiah-u21-ammar-al-yuhaibi: partita del 2026-10-11 contro Al Faisaly esclusa (Postponed).",
+      "al-quadisiah-u21-ammar-al-yuhaibi: partita del 2026-10-19 contro Al-Kholood esclusa (Postponed).",
+      "al-quadisiah-u21-ammar-al-yuhaibi: partita del 2026-11-20 contro Al-Taawoun esclusa (Postponed).",
+      "al-quadisiah-u21-ammar-al-yuhaibi: partita del 2026-11-26 contro Al-Riyadh esclusa (Postponed).",
+      "al-quadisiah-u21-eyad-housa: partita del 2026-11-20 contro Al-Nassr esclusa (Postponed).",
+      "al-quadisiah-u21-eyad-housa: partita del 2026-11-26 contro Al-Fateh esclusa (Postponed).",
+      "al-quadisiah-u21-sultan-harun: partita del 2026-10-20 contro Al-Ittihad esclusa (Postponed).",
+      "al-quadisiah-u21-sultan-harun: partita del 2026-11-20 contro Al-Shabab esclusa (Postponed).",
+      "al-quadisiah-u21-sultan-harun: partita del 2026-11-26 contro Al-Hazem esclusa (Postponed).",
+      "al-raed-u21-samer-al-marwani: partita del 2026-09-10 contro Al-Riyadh esclusa (Postponed).",
+      "al-raed-u21-samer-al-marwani: partita del 2026-10-19 contro Abha esclusa (Postponed).",
+      "al-raed-u21-samer-al-marwani: partita del 2026-11-20 contro Neom SC esclusa (Postponed).",
+      "al-raed-u21-samer-al-marwani: partita del 2026-11-26 contro Al-Hilal esclusa (Postponed).",
+      "al-riyadh-u21-essam-bahri: elenco partite non recuperato (HTTP 404)",
+      "al-riyadh-u21-hussain-al-raqwani: elenco partite non recuperato (HTTP 404)",
+      "al-riyadh-u21-sultan-al-essa: partita del 2026-09-10 contro Al-Kholood esclusa (Postponed).",
+      "al-riyadh-u21-sultan-al-essa: partita del 2026-10-16 contro Al-Hilal esclusa (Postponed).",
+      "al-riyadh-u21-sultan-al-essa: partita del 2026-11-20 contro Al-Hazem esclusa (Postponed).",
+      "al-riyadh-u21-sultan-al-essa: partita del 2026-11-26 contro Abha esclusa (Postponed).",
+      "al-riyadh-u21-talal-al-shubili: elenco partite non recuperato (HTTP 404)",
+      "al-shabab-u21-abdulaziz-al-hadhood: partita del 2026-10-16 contro Al-Ittihad esclusa (Postponed).",
+      "al-shabab-u21-abdulaziz-al-hadhood: partita del 2026-11-20 contro Al-Ettifaq esclusa (Postponed).",
+      "al-shabab-u21-abdulaziz-al-hadhood: partita del 2026-11-26 contro Al-Nassr esclusa (Postponed).",
+      "al-taawoun-u21-abdulrahman-al-ghamdi: partita del 2026-11-20 contro Abha esclusa (Postponed).",
+      "al-taawoun-u21-abdulrahman-al-ghamdi: partita del 2026-11-26 contro Neom SC esclusa (Postponed).",
+      "al-ula-aseel-abdulrazzaq: partita del 2026-10-13 contro Al-Jeel esclusa (Postponed).",
+      "neom-u21-khalid-al-rammah: partita del 2026-09-10 contro Al-Fateh esclusa (Postponed).",
+      "neom-u21-khalid-al-rammah: partita del 2026-10-18 contro Al-Nassr esclusa (Postponed).",
+      "neom-u21-khalid-al-rammah: partita del 2026-11-20 contro Al-Kholood esclusa (Postponed).",
+      "neom-u21-khalid-al-rammah: partita del 2026-11-26 contro Al-Taawoun esclusa (Postponed).",
+      "neom-u21-mohammed-al-hakim: stagioni passate non recuperate (HTTP 404)",
+      "neom-u21-mohammed-al-hakim: partita del 2026-09-10 contro Al-Fateh esclusa (Postponed).",
+      "neom-u21-mohammed-al-hakim: partita del 2026-10-18 contro Al-Nassr esclusa (Postponed).",
+      "neom-u21-mohammed-al-hakim: partita del 2026-11-20 contro Al-Kholood esclusa (Postponed).",
+      "neom-u21-mohammed-al-hakim: partita del 2026-11-26 contro Al-Taawoun esclusa (Postponed).",
+      "al-orobah-rayan-al-hazmi: partita del 2026-10-14 contro Hajer esclusa (Postponed).",
+      "al-orobah-rayan-al-hazmi: partita del 2026-11-06 contro Al Adalah esclusa (Postponed).",
+      "al-orobah-faris-al-zubaidi: partita del 2026-10-14 contro Hajer esclusa (Postponed).",
+      "al-orobah-faris-al-zubaidi: partita del 2026-11-06 contro Al Adalah esclusa (Postponed).",
+      "al-orobah-mohammed-nizar: partita del 2026-10-14 contro Hajer esclusa (Postponed).",
+      "al-orobah-mohammed-nizar: partita del 2026-11-06 contro Al Adalah esclusa (Postponed).",
+      "al-orobah-raed-faraj: partita del 2026-10-14 contro Hajer esclusa (Postponed).",
+      "al-orobah-raed-faraj: partita del 2026-11-06 contro Al Adalah esclusa (Postponed).",
+      "al-ula-yousef-al-honaifesh: partita del 2026-10-13 contro Al-Jeel esclusa (Postponed).",
+      "hajer-basil-al-numayr: partita del 2026-10-14 contro Al Orobah esclusa (Postponed).",
+      "al-adalah-jasim-al-bashah: partita del 2026-11-06 contro Al Orobah esclusa (Postponed).",
+      "al-adalah-ali-al-abbad: partita del 2026-11-06 contro Al Orobah esclusa (Postponed).",
+      "al-jeel-bader-al-saad: partita del 2026-10-13 contro Al Ula esclusa (Postponed).",
+      "al-jeel-bader-al-saad: partita del 2026-10-21 contro Al Jandal esclusa (Postponed).",
+      "al-jeel-ali-kaabi: stagioni passate non recuperate (HTTP 404)",
+      "al-jeel-ali-kaabi: partite di coppa e nazionale non recuperate (HTTP 404); quelle gia' salvate restano.",
+      "al-jeel-ali-kaabi: partita del 2026-10-13 contro Al Ula esclusa (Postponed).",
+      "al-jeel-ali-kaabi: partita del 2026-10-21 contro Al Jandal esclusa (Postponed).",
+      "abha-nawaf-al-ghulaimish: partita del 2026-09-10 contro Diriyah esclusa (Postponed).",
+      "abha-nawaf-al-ghulaimish: partita del 2026-10-11 contro Al Faisaly esclusa (Postponed).",
+      "abha-nawaf-al-ghulaimish: partita del 2026-10-19 contro Al-Kholood esclusa (Postponed).",
+      "abha-nawaf-al-ghulaimish: partita del 2026-11-20 contro Al-Taawoun esclusa (Postponed).",
+      "abha-nawaf-al-ghulaimish: partita del 2026-11-26 contro Al-Riyadh esclusa (Postponed).",
+      "al-hajer-abdullah-al-dossary: partita del 2026-10-14 contro Al Orobah esclusa (Postponed).",
+      "al-jeel-ahmed-kaabi: partita del 2026-10-13 contro Al Ula esclusa (Postponed).",
+      "al-jeel-ahmed-kaabi: partita del 2026-10-21 contro Al Jandal esclusa (Postponed).",
+      "al-jeel-osama-al-jawhar: partita del 2026-10-13 contro Al Ula esclusa (Postponed).",
+      "al-jeel-osama-al-jawhar: partita del 2026-10-21 contro Al Jandal esclusa (Postponed)."
     ],
     "tm_transfers": [
       {
@@ -16058,7 +16907,7 @@
       }
     ],
     "tm_errors": [],
-    "tm_note": "Controllo Transfermarkt: 81 stagioni concordano (o gia' decise), 31 discrepanze da decidere, 9 abbinamenti da confermare, 2 possibili trasferimenti."
+    "tm_note": "Controllo Transfermarkt: 81 stagioni concordano (o gia' decise), 31 discrepanze da decidere, 13 abbinamenti da confermare, 2 possibili trasferimenti."
   },
   "crosscheck": {
     "al-ahli-u21-salem-abdullah__2025-26": {
@@ -16798,7 +17647,7 @@
       "choice_fingerprint": null
     },
     "al-faisaly-saud-haddad__2026-27": {
-      "checked_at": "2026-11-30 09:51",
+      "checked_at": "2026-11-30 11:39",
       "status": "concorda",
       "sofascore": {
         "appearances": 7,
@@ -16830,7 +17679,7 @@
       "choice_fingerprint": null
     },
     "al-faisaly-saud-haddad__2025-26": {
-      "checked_at": "2026-11-30 09:51",
+      "checked_at": "2026-11-30 11:39",
       "status": "discrepanza",
       "sofascore": null,
       "transfermarkt": {
@@ -27063,6 +27912,10 @@
     "al-jeel-ahmed-kaabi__2025-26": "2026-11-30",
     "al-jeel-ahmed-kaabi__2024-25": "2026-11-30",
     "al-jeel-osama-al-jawhar__2025-26": "2026-11-30",
-    "al-jeel-osama-al-jawhar__2024-25": "2026-11-30"
+    "al-jeel-osama-al-jawhar__2024-25": "2026-11-30",
+    "al-hajer-abdullah-al-dossary__2025-26": "2026-11-30",
+    "al-tai-sabr-al-shammari__2025-26": "2026-11-30",
+    "al-tai-sabr-al-shammari__2024-25": "2026-11-30",
+    "al-tai-saleh-al-shammari__2024-25": "2026-11-30"
   }
 }
