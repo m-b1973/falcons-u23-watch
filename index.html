@@ -527,7 +527,7 @@
       <option value="ambiguo">Ambiguo</option>
       <option value="non_trovato">Non trovato</option>
       <option value="in_coda">In coda</option>
-      <option value="tm_open">Discrepanza Transfermarkt da decidere</option>
+      <option value="tm_open">Discrepanza da decidere (dati diversi o mancanti)</option>
       <option value="tm_pending">Abbinamento Transfermarkt da confermare</option>
     </select>
     <button class="btn" id="compareOpenBtn" type="button" hidden>⚖ Confronta selezionati</button>
@@ -858,8 +858,9 @@ function renderStats(){
 }
 
 function renderAlerts(){
-  const issues = players.filter(p => ['da_verificare','ambiguo','non_trovato'].includes(p.match_status));
-  const tmOpen = players.filter(p => tmPlayerState(p) === 'open');
+  // Chi manca del tutto su Sofascore sta fra le discrepanze, non qui.
+  const issues = players.filter(p => ['da_verificare','ambiguo','non_trovato'].includes(p.match_status) && !sofaIsMissing(p));
+  const tmOpen = players.filter(isDiscrepancy);
   const tmPending = players.filter(tmIsPending);
   const tmTransfers = (metaStatus && metaStatus.tm_transfers) || [];
   const tmErrors = (metaStatus && metaStatus.tm_errors) || [];
@@ -873,15 +874,14 @@ function renderAlerts(){
   }
   box.style.display = '';
   const bits = [];
-  if(issues.length) bits.push(`${issues.length} giocatori richiedono attenzione (numero di maglia mancante, nome non trovato o corrispondenza ambigua)`);
-  if(tmCount) bits.push(`Transfermarkt: ${tmOpen.length} con discrepanze da decidere, ${tmPending.length} schede da confermare, ${tmTransfers.length} possibili trasferimenti`);
+  if(issues.length) bits.push(`${issues.length} giocatori richiedono attenzione (numero di maglia mancante o corrispondenza ambigua)`);
+  if(tmCount) bits.push(`${tmOpen.length} discrepanze da decidere (dati diversi o mancanti fra Sofascore e Transfermarkt), Transfermarkt: ${tmPending.length} schede da confermare, ${tmTransfers.length} possibili trasferimenti`);
   if(!tmCount && tmErrors.length) bits.push('controllo Transfermarkt con avvisi');
   summaryEl.textContent = '⚠ ' + bits.join(' · ');
   const tmRow = (p, pill, label, text) => `<div class="alert-row clickable" data-open-player="${escapeHtml(p.id)}" tabindex="0" role="button">
       <span class="pill ${pill}">${label}</span><span><b>${escapeHtml(p.name)}</b> — ${escapeHtml(p.club)}. ${text}</span></div>`;
   const tmRows = []
-    .concat(tmOpen.map(p => tmRow(p, 'pill-warning', 'TM discrepanza',
-      escapeHtml(SEASONS.filter(s => tmIsOpen(tmEntry(p.id, s))).map(s => s + ': ' + tmDiffText(tmEntry(p.id, s))).join(' · ')))))
+    .concat(tmOpen.map(p => tmRow(p, 'pill-warning', 'Discrepanza', escapeHtml(discrepancyText(p)))))
     .concat(tmPending.map(p => tmRow(p, 'pill-pending', 'TM da confermare',
       `${(p.tm_candidates||[]).length} candidati trovati su Transfermarkt.`)))
     .concat(tmTransfers.map(t => {
@@ -931,7 +931,27 @@ function tmEntry(id, season){ return crosscheckCache[id + '__' + season] || null
 // vengono da "tm_performance" in data.json, vedi applyData.
 function isTmSource(p){ return !!(p && p.stats_source === 'transfermarkt' && p.transfermarkt_id); }
 function tmIsOpen(e){ return !!(e && e.status === 'discrepanza' && !e.choice); }
-function tmIsPending(p){ return p.tm_match_status === 'da_confermare' && !p.transfermarkt_id; }
+// "Da confermare" con dei candidati: Matteo sceglie quello giusto ("È lui").
+// Senza nessun candidato non c'e' niente da scegliere: e' una discrepanza,
+// dati mancanti su Transfermarkt, che si chiude confermando che non c'e'.
+function tmIsPending(p){
+  return p.tm_match_status === 'da_confermare' && !p.transfermarkt_id && (p.tm_candidates||[]).length > 0;
+}
+function tmIsMissing(p){
+  return p.tm_match_status === 'da_confermare' && !p.transfermarkt_id && !(p.tm_candidates||[]).length;
+}
+// Lo stesso dal lato Sofascore: nessun giocatore corrispondente e nessun link.
+function sofaIsMissing(p){ return p.match_status === 'non_trovato' && !p.sofascore_player_id; }
+// Discrepanza da decidere: numeri diversi fra le due fonti, oppure una delle
+// due non ha proprio dati su questo giocatore.
+function isDiscrepancy(p){ return tmPlayerState(p) === 'open' || sofaIsMissing(p); }
+function discrepancyText(p){
+  const bits = [];
+  if(sofaIsMissing(p)) bits.push('Dati mancanti su Sofascore');
+  if(tmIsMissing(p)) bits.push('Dati mancanti su Transfermarkt');
+  SEASONS.filter(s => tmIsOpen(tmEntry(p.id, s))).forEach(s => bits.push(s + ': ' + tmDiffText(tmEntry(p.id, s))));
+  return bits.join(' · ');
+}
 function tmTransferOf(p){
   return ((metaStatus && metaStatus.tm_transfers) || []).find(t => t.pid === p.id) || null;
 }
@@ -940,6 +960,7 @@ function tmTransferOf(p){
 // stagione da decidere, grigia se l'abbinamento e' da confermare.
 function tmPlayerState(p){
   if(tmIsPending(p)) return 'pending';
+  if(tmIsMissing(p)) return 'open';
   if(isTmSource(p)) return 'source';
   const entries = SEASONS.map(s => tmEntry(p.id, s)).filter(Boolean);
   if(entries.some(tmIsOpen)) return 'open';
@@ -950,7 +971,7 @@ function tmTagHtml(p){
   const st = tmPlayerState(p);
   if(!st) return '';
   const title = {ok:'Transfermarkt concorda (o la differenza è già stata decisa)',
-                 open:'Sofascore e Transfermarkt non coincidono: da decidere nella scheda',
+                 open:'Discrepanza da decidere nella scheda: Sofascore e Transfermarkt non coincidono, o su Transfermarkt mancano i dati',
                  pending:'Scheda Transfermarkt da confermare',
                  source:'Dati presi da Transfermarkt (fonte scelta per questo giocatore)'}[st];
   return `<span class="tm-tag tm-${st}" title="${escapeHtml(title)}">TM</span>`;
@@ -1021,23 +1042,42 @@ function tmDiffText(e){
 
 function tmBoxHtml(p, season){
   const out = [];
-  if(tmIsPending(p)){
-    const c = p.tm_candidates || [];
-    out.push(`<div class="tm-box">
-      <div class="tm-title">Transfermarkt: scheda da confermare</div>
-      ${c.length
-        ? `<div>Non sono sicuro di quale sia la scheda giusta (anno di nascita, nazionalità o club non tornano, oppure i candidati sono più d'uno). Scegli tra quelli trovati, oppure incolla il link giusto con “✎ Modifica link”.</div>
-           <div class="table-scroll"><table class="match-table"><thead><tr><th>Nome</th><th>Nato il</th><th>Club</th><th></th></tr></thead><tbody>
-           ${c.map(x => `<tr>
-             <td><a href="${escapeHtml(x.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(x.name||x.id)} ↗</a></td>
-             <td class="mono tabular">${escapeHtml(x.birth||'–')}</td>
-             <td>${escapeHtml(x.club||'–')}</td>
-             <td><button class="link-btn confirm-btn no-print edit-only" type="button" data-tm-confirm="${escapeHtml(x.id)}">È lui</button></td>
-           </tr>`).join('')}
-           </tbody></table></div>`
-        : `<div>Cercando il nome su Transfermarkt non ho trovato nessun candidato saudita con l'anno di nascita giusto. Se il giocatore c'è, incolla il link della sua scheda con “✎ Modifica link”.</div>`}
+  // Dati mancanti: una delle due fonti non ha nessun giocatore corrispondente.
+  // E' una discrepanza come le altre e si chiude confermando che e' cosi'.
+  if(sofaIsMissing(p)){
+    out.push(`<div class="tm-box open">
+      <div class="tm-title">Discrepanza: dati mancanti su Sofascore</div>
+      <div>Su Sofascore non ho trovato nessun giocatore corrispondente. Se c'è, incolla il link della sua scheda con “✎ Aggiungi link”; se hai controllato e non c'è, confermalo.</div>
+      <div class="tm-actions no-print edit-only"><button class="link-btn confirm-btn" type="button" id="confirmMatchBtn" title="Chiude la discrepanza. Senza link Sofascore il giocatore resta senza statistiche: il link si può aggiungere dopo.">✓ Conferma: non è su Sofascore</button></div>
+    </div>`);
+  }
+  if(tmIsMissing(p)){
+    out.push(`<div class="tm-box open">
+      <div class="tm-title">Discrepanza: dati mancanti su Transfermarkt</div>
+      <div>Cercando il nome su Transfermarkt non ho trovato nessun candidato saudita con l'anno di nascita giusto. Se il giocatore c'è, incolla il link della sua scheda con “✎ Modifica link”; se hai controllato e non c'è, confermalo.</div>
+      <div class="tm-actions no-print edit-only"><button class="link-btn confirm-btn" type="button" data-tm-none="" title="Chiude la discrepanza e non lo cerca più su Transfermarkt. Se poi trovi la scheda, incolla il link con “✎ Modifica link”.">✓ Conferma: non è su Transfermarkt</button></div>
     </div>`);
     return out.join('');
+  }
+  if(tmIsPending(p)){
+    const c = p.tm_candidates;
+    out.push(`<div class="tm-box">
+      <div class="tm-title">Transfermarkt: scheda da confermare</div>
+      <div>Non sono sicuro di quale sia la scheda giusta (anno di nascita, nazionalità o club non tornano, oppure i candidati sono più d'uno). Scegli tra quelli trovati, oppure incolla il link giusto con “✎ Modifica link”.</div>
+      <div class="table-scroll"><table class="match-table"><thead><tr><th>Nome</th><th>Nato il</th><th>Club</th><th></th></tr></thead><tbody>
+      ${c.map(x => `<tr>
+        <td><a href="${escapeHtml(x.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(x.name||x.id)} ↗</a></td>
+        <td class="mono tabular">${escapeHtml(x.birth||'–')}</td>
+        <td>${escapeHtml(x.club||'–')}</td>
+        <td><button class="link-btn confirm-btn no-print edit-only" type="button" data-tm-confirm="${escapeHtml(x.id)}">È lui</button></td>
+      </tr>`).join('')}
+      </tbody></table></div>
+      <div class="tm-actions no-print edit-only"><button class="link-btn" type="button" data-tm-none="" title="Nessuno dei candidati è lui: non lo cerca più su Transfermarkt. Se poi trovi la scheda, incolla il link con “✎ Modifica link”.">Nessuno di questi: non è su Transfermarkt</button></div>
+    </div>`);
+    return out.join('');
+  }
+  if(p.tm_match_status === 'assente' && !p.transfermarkt_id){
+    out.push(`<div class="tm-line">Nessuna scheda Transfermarkt (confermato a mano). Se la trovi, incolla il link con “✎ Modifica link”.</div>`);
   }
   if(isTmSource(p)){
     out.push(`<div class="tm-line ok">Fonte dei dati: <b>Transfermarkt</b>, scelta per questo giocatore (tutte le stagioni). Transfermarkt non dà un rating.
@@ -1134,6 +1174,19 @@ async function confirmTmCandidate(id, tmId){
   }
 }
 
+async function confirmTmNone(id){
+  try{
+    const {res, data} = await postLocal('/api/tm/none', {id});
+    if(!res.ok) throw new Error((data && data.error) || ('http ' + res.status));
+    const idx = players.findIndex(x => x.id === id);
+    if(idx >= 0) players[idx] = Object.assign({}, players[idx], data);
+    renderAll();
+    showToast('Confermato: ' + data.name + ' non è su Transfermarkt. La discrepanza è chiusa.');
+  }catch(e){
+    showToast('Non sono riuscito a salvare la conferma (' + e.message + '). Controlla che il server locale sia avviato.');
+  }
+}
+
 // Il controllo gira in sottofondo nel server: lo seguiamo finche' non finisce
 // e poi ricarichiamo data.json.
 let tmWatch = null;
@@ -1188,7 +1241,7 @@ function filteredPlayers(){
     if(f.search && !p.name.toLowerCase().includes(f.search)) return false;
     if(f.club && p.club !== f.club) return false;
     if(!roleMatches(p.role, f.role)) return false;
-    if(f.status === 'tm_open'){ if(tmPlayerState(p) !== 'open') return false; }
+    if(f.status === 'tm_open'){ if(!isDiscrepancy(p)) return false; }
     else if(f.status === 'tm_pending'){ if(!tmIsPending(p)) return false; }
     else if(f.status && p.match_status !== f.status) return false;
     return true;
@@ -1906,7 +1959,9 @@ async function confirmMatch(id){
     const idx = players.findIndex(x=>x.id===id);
     if(idx>=0) players[idx] = Object.assign({}, players[idx], updated);
     renderAll();
-    showToast('Match confermato nel file locale. Premi "Aggiorna dati" per recuperare il rendimento reale.');
+    showToast(p.sofascore_player_id
+      ? 'Match confermato nel file locale. Premi "Aggiorna dati" per recuperare il rendimento reale.'
+      : p.name + ' confermato: esce dalle segnalazioni. Senza link Sofascore non ha statistiche; puoi aggiungerlo dopo con "Aggiungi link".');
   }catch(e){
     showToast('Non sono riuscito a confermare il match. Controlla che il server locale (server.py) sia avviato e riprova.');
     if(btn) btn.disabled = false;
@@ -2096,6 +2151,9 @@ function renderDetail(){
         <a class="link-btn" href="${sofascoreUrl(p)}" target="_blank" rel="noopener noreferrer">↗ Sofascore</a>
         <a class="link-btn" href="${transfermarktUrl(p)}" target="_blank" rel="noopener noreferrer">↗ Transfermarkt</a>
         ${(isUncertainMatch(p) && p.sofascore_player_id) ? `<button class="link-btn confirm-btn edit-only" id="confirmMatchBtn" type="button">✓ Conferma match</button>` : ''}
+        ${(isUncertainMatch(p) && !p.sofascore_player_id && !sofaIsMissing(p))
+          // Da verificare o ambiguo senza link: si conferma il dato cosi' com'e'.
+          ? `<button class="link-btn confirm-btn edit-only" id="confirmMatchBtn" type="button" title="Toglie il giocatore dalla lista da verificare. Senza link Sofascore resta senza statistiche: il link si puo' aggiungere dopo.">✓ Conferma dato</button>` : ''}
         ${(p.sofascore_player_id || p.transfermarkt_id) ? `<button class="link-btn edit-only" id="playerUpdateBtn" type="button">↻ Aggiorna questo giocatore${updateSourcesLabel(p)}</button>` : ''}
         <button class="link-btn edit-only" id="editLinkBtn" type="button">✎ ${hasAnyLink ? 'Modifica link' : 'Aggiungi link'}</button>
         <button class="link-btn edit-only" id="editClubBtn" type="button">✎ Modifica club</button>
@@ -2204,6 +2262,9 @@ function renderDetail(){
   });
   el.querySelectorAll('[data-tm-confirm]').forEach(b=>{
     b.addEventListener('click', () => { b.disabled = true; confirmTmCandidate(p.id, b.dataset.tmConfirm); });
+  });
+  el.querySelectorAll('[data-tm-none]').forEach(b=>{
+    b.addEventListener('click', () => { b.disabled = true; confirmTmNone(p.id); });
   });
 
   document.getElementById('seasonSelect').addEventListener('change', e=>{
@@ -2765,6 +2826,8 @@ function rosterExportData(){
 
 function tmCsvState(p, season){
   if(tmIsPending(p)) return 'scheda da confermare';
+  if(tmIsMissing(p)) return 'dati mancanti su Transfermarkt';
+  if(p.tm_match_status === 'assente' && !p.transfermarkt_id) return 'non presente su Transfermarkt (confermato)';
   const e = tmEntry(p.id, season);
   if(!e) return '';
   if(e.status === 'concorda') return 'concorda';
