@@ -665,18 +665,18 @@
       "jersey_first_team_nt": null,
       "jersey_u21_nt": null,
       "match_confidence": "alta",
-      "match_note": "Sofascore: Suhaib Al Hawsawi, 04/06/2007, attaccante, senza squadra registrata. Nome, anno e ruolo coincidono. Ricerca fatta da Claude il 2026-09-05. Club cambiato dalla lista \"NT U23 rendimento.csv\" il 2026-11-30: da AL ITTIHAD U21 a AL ITTIHAD. Squadra Sofascore letta dalla scheda del giocatore il 2026-12-16: No team (id 241802).",
+      "match_note": "Sofascore: Suhaib Al Hawsawi, 04/06/2007, attaccante, senza squadra registrata. Nome, anno e ruolo coincidono. Ricerca fatta da Claude il 2026-09-05. Club cambiato dalla lista \"NT U23 rendimento.csv\" il 2026-11-30: da AL ITTIHAD U21 a AL ITTIHAD. Squadra Sofascore letta dalla scheda del giocatore il 2026-12-18: Al-Ittihad (id 34315).",
       "match_status": "matched",
       "name": "Suhayb Al Hawsawi",
       "official_id": null,
       "role": "ATT EST",
       "sofascore_name": null,
       "sofascore_player_id": 2256361,
-      "sofascore_team_id": 241802,
+      "sofascore_team_id": 34315,
       "transfermarkt_id": "1248996",
       "year_of_birth": 2007,
       "id": "al-ittihad-u21-suhayb-al-hawsawi",
-      "sofascore_team_name": "No team",
+      "sofascore_team_name": "Al-Ittihad",
       "tm_match_status": "auto",
       "tm_candidates": []
     },
@@ -1091,20 +1091,20 @@
       "jersey_first_team_nt": "17",
       "jersey_u21_nt": null,
       "match_confidence": "alta",
-      "match_note": "Sofascore: Hussain Al-Raqwani, 27/09/2005, centrocampista Al-Riyadh prima squadra (maglia 17). Nome, anno e societa' coincidono. Ricerca fatta da Claude il 2026-09-05. Club cambiato dalla lista \"NT U23 rendimento.csv\" il 2026-11-30: da AL RIYADH U21 a AL RIYADH. Squadra Sofascore letta dalla scheda del giocatore il 2026-12-02: No team (id 241802).",
+      "match_note": "Sofascore: Hussain Al-Raqwani, 27/09/2005, centrocampista Al-Riyadh prima squadra (maglia 17). Nome, anno e societa' coincidono. Ricerca fatta da Claude il 2026-09-05. Club cambiato dalla lista \"NT U23 rendimento.csv\" il 2026-11-30: da AL RIYADH U21 a AL RIYADH. Squadra Sofascore letta dalla scheda del giocatore il 2026-12-18: Al-Riyadh (id 168088).",
       "match_status": "matched",
       "name": "Hussain Al Raqwani",
       "official_id": null,
       "role": "ATT EST",
       "sofascore_name": null,
       "sofascore_player_id": 1924291,
-      "sofascore_team_id": 241802,
+      "sofascore_team_id": 168088,
       "transfermarkt_id": "1304125",
       "year_of_birth": 2005,
       "id": "al-riyadh-u21-hussain-al-raqwani",
       "tm_match_status": "auto",
       "tm_candidates": [],
-      "sofascore_team_name": "No team"
+      "sofascore_team_name": "Al-Riyadh"
     },
     {
       "club": "AL RIYADH",
@@ -2355,12 +2355,24 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        {
+          "event_id": 17528422,
+          "date": "2026-12-18",
+          "opponent": "Al-Khaleej",
+          "home_away": "away",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       ],
       "player_id": "al-diriyah-abdulelah-al-jafari",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [],
       "other_absent": []
     },
@@ -2621,7 +2633,7 @@
       "player_id": "al-faisaly-saud-haddad",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251995,
@@ -3071,7 +3083,7 @@
       "player_id": "al-fateh-abdulaziz-al-fawaz",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16252001,
@@ -3338,7 +3350,7 @@
       "player_id": "al-fateh-abdulaziz-al-suwailem",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16252001,
@@ -3576,12 +3588,24 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        {
+          "event_id": 17528431,
+          "date": "2026-12-17",
+          "opponent": "Al-Riyadh",
+          "home_away": "away",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       ],
       "player_id": "al-ittihad-mohammed-barnawi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16623315,
@@ -3899,12 +3923,24 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        {
+          "event_id": 17528431,
+          "date": "2026-12-17",
+          "opponent": "Al-Riyadh",
+          "home_away": "away",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       ],
       "player_id": "al-ittihad-mohammed-fallatah",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251992,
@@ -4154,12 +4190,24 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        {
+          "event_id": 17528422,
+          "date": "2026-12-18",
+          "opponent": "Diriyah",
+          "home_away": "home",
+          "status": "subentrato",
+          "minutes": 10,
+          "rating": 6.4,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       ],
       "player_id": "al-khaleej-thamer-al-khaibri",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16875514,
@@ -4410,7 +4458,7 @@
       "player_id": "al-kholood-hamed-al-shanqity",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251989,
@@ -4741,7 +4789,7 @@
       "player_id": "al-kholood-yazan-madani",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251989,
@@ -5008,7 +5056,7 @@
       "player_id": "al-fayha-u21-ali-al-hussain",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251988,
@@ -5542,7 +5590,7 @@
       "player_id": "al-ittihad-u21-talal-haji",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [],
       "other_absent": []
     },
@@ -5744,7 +5792,7 @@
       "player_id": "al-nassr-u21-awad-aman",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251986,
@@ -6031,7 +6079,7 @@
       "player_id": "al-okhdood-saud-salem",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251996,
@@ -6250,7 +6298,7 @@
       "player_id": "al-quadisiah-u21-ahmed-al-siyahi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16863572,
@@ -6532,12 +6580,24 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        {
+          "event_id": 17528424,
+          "date": "2026-12-17",
+          "opponent": "Al-Hilal",
+          "home_away": "away",
+          "status": "subentrato",
+          "minutes": 1,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       ],
       "player_id": "al-quadisiah-u21-ammar-al-yuhaibi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251993,
@@ -6804,7 +6864,7 @@
       "player_id": "al-quadisiah-u21-eyad-housa",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251993,
@@ -7151,7 +7211,7 @@
       "player_id": "al-quadisiah-u21-sultan-harun",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251993,
@@ -7405,12 +7465,24 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        {
+          "event_id": 17528431,
+          "date": "2026-12-17",
+          "opponent": "Al-Ittihad",
+          "home_away": "home",
+          "status": "panchina",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       ],
       "player_id": "al-riyadh-u21-essam-bahri",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251987,
@@ -7576,12 +7648,48 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        {
+          "event_id": 17528382,
+          "date": "2026-12-05",
+          "opponent": "Al-Hazem",
+          "home_away": "home",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 17528395,
+          "date": "2026-12-10",
+          "opponent": "Abha",
+          "home_away": "away",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
+        },
+        {
+          "event_id": 17528431,
+          "date": "2026-12-17",
+          "opponent": "Al-Ittihad",
+          "home_away": "home",
+          "status": "panchina",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       ],
       "player_id": "al-riyadh-u21-hussain-al-raqwani",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-01 17:26.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251987,
@@ -7788,7 +7896,7 @@
       "player_id": "al-shabab-u21-abdulaziz-al-hadhood",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251994,
@@ -7995,7 +8103,7 @@
       "player_id": "al-shabab-u21-abdullah-majed",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [],
       "other_absent": []
     },
@@ -8185,7 +8293,7 @@
       "player_id": "al-taawoun-u21-abdulrahman-al-ghamdi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16875514,
@@ -8456,7 +8564,7 @@
       "player_id": "al-ula-aseel-abdulrazzaq",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [],
       "other_absent": []
     },
@@ -8646,7 +8754,7 @@
       "player_id": "al-zulfi-saud-al-tumbukti",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251987,
@@ -8865,7 +8973,7 @@
       "player_id": "neom-u21-khalid-al-rammah",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251995,
@@ -9164,7 +9272,7 @@
       "player_id": "neom-u21-mohammed-al-hakim",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 17362916,
@@ -9431,7 +9539,7 @@
       "player_id": "al-ettifaq-u21-abdullah-ziyad-al-ghamdi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 17497563,
@@ -9637,12 +9745,24 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        {
+          "event_id": 17528431,
+          "date": "2026-12-17",
+          "opponent": "Al-Ittihad",
+          "home_away": "home",
+          "status": "titolare",
+          "minutes": 45,
+          "rating": 6.0,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       ],
       "player_id": "al-ettifaq-u21-awad-dahal",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16875514,
@@ -9893,7 +10013,7 @@
       "player_id": "al-ettifaq-u21-jalal-al-salem",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [],
       "other_absent": []
     },
@@ -10095,7 +10215,7 @@
       "player_id": "al-fateh-u21-mahadi-al-obood",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [],
       "other_absent": []
     },
@@ -10268,12 +10388,24 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        {
+          "event_id": 17528424,
+          "date": "2026-12-17",
+          "opponent": "Abha",
+          "home_away": "home",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       ],
       "player_id": "al-hilal-u21-meshal-al-dawoud",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [],
       "other_absent": []
     },
@@ -10446,12 +10578,24 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        {
+          "event_id": 17528424,
+          "date": "2026-12-17",
+          "opponent": "Abha",
+          "home_away": "home",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       ],
       "player_id": "al-hilal-u21-mohammed-al-sournouk",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50."
+      "note": "Aggiornato in locale il 2026-12-18 17:15."
     },
     "al-hilal-u21-saad-al-mutairi__2026-27": {
       "matches": [
@@ -10825,12 +10969,24 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        {
+          "event_id": 17528424,
+          "date": "2026-12-17",
+          "opponent": "Abha",
+          "home_away": "home",
+          "status": "panchina",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       ],
       "player_id": "al-hilal-u21-sabri-dahal",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251991,
@@ -11148,12 +11304,24 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        {
+          "event_id": 17528431,
+          "date": "2026-12-17",
+          "opponent": "Al-Ittihad",
+          "home_away": "home",
+          "status": "subentrato",
+          "minutes": 45,
+          "rating": 7.2,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       ],
       "player_id": "al-riyadh-u21-sultan-al-essa",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251987,
@@ -11420,7 +11588,7 @@
       "player_id": "al-nassr-u21-saad-haqawi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251986,
@@ -11691,7 +11859,7 @@
       "player_id": "al-taawoun-u21-turki-al-shaifan",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [],
       "other_absent": []
     },
@@ -12079,12 +12247,24 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        {
+          "event_id": 17528431,
+          "date": "2026-12-17",
+          "opponent": "Al-Riyadh",
+          "home_away": "away",
+          "status": "subentrato",
+          "minutes": 11,
+          "rating": 6.3,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       ],
       "player_id": "al-ittihad-u21-suhayb-al-hawsawi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-15 07:43.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [],
       "other_absent": []
     },
@@ -12286,7 +12466,7 @@
       "player_id": "al-kholood-u21-rakan-bin-jamaan",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251989,
@@ -12764,7 +12944,7 @@
       "player_id": "al-hilal-u21-rayan-al-ghamdi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [],
       "other_absent": []
     },
@@ -12954,7 +13134,7 @@
       "player_id": "al-jabalin-yazeed-al-rushaidan",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251990,
@@ -13161,7 +13341,7 @@
       "player_id": "jeddah-saad-nader-al-rashed",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251989,
@@ -13368,7 +13548,7 @@
       "player_id": "al-orobah-rayan-al-hazmi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251997,
@@ -13575,7 +13755,7 @@
       "player_id": "al-orobah-faris-al-zubaidi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251997,
@@ -13782,7 +13962,7 @@
       "player_id": "al-orobah-mohammed-nizar",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251997,
@@ -13989,7 +14169,7 @@
       "player_id": "al-orobah-raed-faraj",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251997,
@@ -14196,7 +14376,7 @@
       "player_id": "al-ula-yousef-al-honaifesh",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16252001,
@@ -14403,7 +14583,7 @@
       "player_id": "hajer-basil-al-numayr",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [],
       "other_absent": []
     },
@@ -14593,7 +14773,7 @@
       "player_id": "al-adalah-jasim-al-bashah",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251988,
@@ -14800,7 +14980,7 @@
       "player_id": "al-adalah-ali-al-abbad",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251988,
@@ -14995,7 +15175,7 @@
       "player_id": "al-jeel-bader-al-saad",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [],
       "other_absent": []
     },
@@ -15173,7 +15353,7 @@
       "player_id": "al-jeel-ali-kaabi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50."
+      "note": "Aggiornato in locale il 2026-12-18 17:15."
     },
     "al-tai-muhannad-al-harthi__2026-27": {
       "matches": [
@@ -15361,7 +15541,7 @@
       "player_id": "al-tai-muhannad-al-harthi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251993,
@@ -15568,7 +15748,7 @@
       "player_id": "al-raed-meshari-al-oufi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [],
       "other_absent": []
     },
@@ -15758,7 +15938,7 @@
       "player_id": "damac-fc-jawad-alhassan",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251998,
@@ -15977,7 +16157,7 @@
       "player_id": "al-hazem-u21-khalid-abduljawad",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251999,
@@ -16503,7 +16683,7 @@
       "player_id": "al-raed-u21-samer-al-marwani",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [],
       "other_absent": []
     },
@@ -16697,12 +16877,24 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        {
+          "event_id": 17528424,
+          "date": "2026-12-17",
+          "opponent": "Al-Hilal",
+          "home_away": "away",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       ],
       "player_id": "abha-nawaf-al-ghulaimish",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [],
       "other_absent": []
     },
@@ -16892,7 +17084,7 @@
       "player_id": "al-taawoun-u21-abdulmalik-al-harbi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251990,
@@ -17087,7 +17279,7 @@
       "player_id": "al-jeel-ahmed-kaabi",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [],
       "other_absent": []
     },
@@ -17265,7 +17457,7 @@
       "player_id": "al-jeel-osama-al-jawhar",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [],
       "other_absent": []
     },
@@ -17455,7 +17647,7 @@
       "player_id": "al-hajer-abdullah-al-dossary",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [],
       "other_absent": []
     },
@@ -17645,7 +17837,7 @@
       "player_id": "al-raed-tamim-al-shuqayra",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251991,
@@ -17852,7 +18044,7 @@
       "player_id": "al-tai-sabr-al-shammari",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16251993,
@@ -18059,7 +18251,7 @@
       "player_id": "al-tai-saleh-al-shammari",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [],
       "other_absent": []
     },
@@ -18249,7 +18441,7 @@
       "player_id": "al-ula-ali-ayyad-al-nakhli",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [
         {
           "event_id": 16252001,
@@ -18456,7 +18648,7 @@
       "player_id": "al-faisaly-abdulelah-nassief",
       "season": "2026-27",
       "source": "sofascore_event_lineups_local",
-      "note": "Aggiornato in locale il 2026-12-17 10:50.",
+      "note": "Aggiornato in locale il 2026-12-18 17:15.",
       "other_matches": [],
       "other_absent": []
     }
@@ -18607,12 +18799,12 @@
       "source": "Sofascore (Saudi Pro League 2025-26)"
     },
     "al-khaleej-thamer-al-khaibri__2026-27": {
-      "appearances": 9,
-      "minutes": 368,
+      "appearances": 10,
+      "minutes": 378,
       "goals": 1,
       "yellow": 0,
       "red": 0,
-      "avg_rating": 6.56,
+      "avg_rating": 6.54,
       "source": "Sofascore (aggiornamento locale, 2026-27)"
     },
     "al-kholood-hamed-al-shanqity__2026-27": {
@@ -18715,8 +18907,8 @@
       "source": "Sofascore (aggiornamento locale, 2026-27)"
     },
     "al-quadisiah-u21-ammar-al-yuhaibi__2026-27": {
-      "appearances": 6,
-      "minutes": 86,
+      "appearances": 7,
+      "minutes": 87,
       "goals": 0,
       "yellow": 0,
       "red": 0,
@@ -18832,12 +19024,12 @@
       "source": "Sofascore (aggiornamento locale, 2026-27)"
     },
     "al-ettifaq-u21-awad-dahal__2026-27": {
-      "appearances": 6,
-      "minutes": 368,
+      "appearances": 7,
+      "minutes": 413,
       "goals": 0,
       "yellow": 0,
       "red": 0,
-      "avg_rating": 6.77,
+      "avg_rating": 6.66,
       "source": "Sofascore (aggiornamento locale, 2026-27)"
     },
     "al-ettifaq-u21-jalal-al-salem__2026-27": {
@@ -18895,12 +19087,12 @@
       "source": "Sofascore (aggiornamento locale, 2026-27)"
     },
     "al-riyadh-u21-sultan-al-essa__2026-27": {
-      "appearances": 10,
-      "minutes": 738,
+      "appearances": 11,
+      "minutes": 783,
       "goals": 0,
       "yellow": 0,
       "red": 0,
-      "avg_rating": 6.27,
+      "avg_rating": 6.35,
       "source": "Sofascore (aggiornamento locale, 2026-27)"
     },
     "al-nassr-u21-saad-haqawi__2026-27": {
@@ -19282,12 +19474,12 @@
       "source": "Sofascore (aggiornamento locale, 2026-27)"
     },
     "al-ittihad-u21-suhayb-al-hawsawi__2026-27": {
-      "appearances": 0,
-      "minutes": 0,
+      "appearances": 1,
+      "minutes": 11,
       "goals": 0,
       "yellow": 0,
       "red": 0,
-      "avg_rating": null,
+      "avg_rating": 6.3,
       "source": "Sofascore (aggiornamento locale, 2026-27)"
     },
     "al-kholood-u21-rakan-bin-jamaan__2026-27": {
@@ -19689,9 +19881,9 @@
   },
   "meta": {
     "last_official_update": null,
-    "last_sofascore_update": "2026-12-17",
-    "last_transfermarkt_update": "2026-12-17",
-    "last_update_note": "Aggiornamento locale: stagione corrente (2026-27) rinfrescata per 64 giocatori con match confermato. Squadra Sofascore corretta per 4 giocatori. Aggiornamento veloce: 1045 partite gia' salvate riusate, 35 formazioni condivise tra compagni.",
+    "last_sofascore_update": "2026-12-18",
+    "last_transfermarkt_update": "2026-12-18",
+    "last_update_note": "Aggiornamento locale: stagione corrente (2026-27) rinfrescata per 66 giocatori con match confermato. Squadra Sofascore corretta per 2 giocatori. Aggiornamento veloce: 1095 partite gia' salvate riusate, 38 formazioni condivise tra compagni.",
     "last_update_errors": [
       "al-ahli-u21-salem-abdullah: partita di coppa/nazionale 16698909 non recuperata (HTTP 404)",
       "al-ahli-u21-salem-abdullah: nessuna partita di campionato trovata per la stagione 2026-27 (dati esistenti lasciati intatti).",
@@ -19700,11 +19892,11 @@
       "al-ettifaq-u21-jalal-al-salem: partita di coppa/nazionale 16698807 non recuperata (HTTP 404)",
       "al-ettifaq-u21-jalal-al-salem: partita di coppa/nazionale 16698930 non recuperata (HTTP 404)",
       "al-faisaly-moyad-saleem: elenco partite non recuperato (HTTP 404)",
+      "al-faisaly-saud-haddad: partita del 2026-12-18 contro Al-Taawoun esclusa (2nd half).",
       "al-faisaly-wael-kadan: elenco partite non recuperato (HTTP 404)",
       "al-fateh-u21-mahmoud-al-burayh: stagioni passate non recuperate (HTTP 404)",
       "al-fateh-u21-mahmoud-al-burayh: nessuna partita di campionato trovata per la stagione 2026-27 (dati esistenti lasciati intatti).",
       "al-hazem-u21-adnan-al-bishri: elenco partite non recuperato (HTTP 404)",
-      "al-hazem-u21-yazan-al-ruwaili: squadra aggiornata da 168086 a 1120300 (Al-Hazem U21).",
       "al-hazem-u21-yazan-al-ruwaili: nessuna partita di campionato trovata per la stagione 2026-27 (dati esistenti lasciati intatti).",
       "al-hilal-u21-abdulaziz-jarmosh: stagioni passate non recuperate (HTTP 404)",
       "al-hilal-u21-abdulaziz-jarmosh: nessuna partita di campionato trovata per la stagione 2026-27 (dati esistenti lasciati intatti).",
@@ -19712,6 +19904,7 @@
       "al-hilal-u21-ibrahim-hamlan: nessuna partita di campionato trovata per la stagione 2026-27 (dati esistenti lasciati intatti).",
       "al-hilal-u21-mohammed-al-sournouk: stagioni passate non recuperate (HTTP 404)",
       "al-hilal-u21-mohammed-al-sournouk: partite di coppa e nazionale non recuperate (HTTP 404); quelle gia' salvate restano.",
+      "al-hilal-u21-rayan-al-ghamdi: partita del 2026-12-17 contro Al-Saqer esclusa (Postponed).",
       "al-hilal-u21-saad-al-mutairi: nessuna partita di campionato trovata per la stagione 2026-27 (dati esistenti lasciati intatti).",
       "al-hilal-u21-saleh-barnawi: nessuna partita di campionato trovata per la stagione 2026-27 (dati esistenti lasciati intatti).",
       "al-hilal-u21-turki-al-ghumayl: partita di coppa/nazionale 16698785 non recuperata (HTTP 404)",
@@ -19721,7 +19914,7 @@
       "al-ittihad-u21-farhah-ali-al-shamrani: stagioni passate non recuperate (HTTP 404)",
       "al-ittihad-u21-farhah-ali-al-shamrani: partite di coppa e nazionale non recuperate (HTTP 404); quelle gia' salvate restano.",
       "al-ittihad-u21-farhah-ali-al-shamrani: nessuna partita di campionato trovata per la stagione 2026-27 (dati esistenti lasciati intatti).",
-      "al-ittihad-u21-suhayb-al-hawsawi: elenco partite non recuperato (HTTP 404)",
+      "al-ittihad-u21-suhayb-al-hawsawi: squadra aggiornata da 241802 a 34315 (Al-Ittihad).",
       "al-ittihad-u21-yassen-al-jaber: elenco partite non recuperato (HTTP 404)",
       "al-nassr-u21-abdulrahman-sufyani: partita di coppa/nazionale 16857381 non recuperata (HTTP 404)",
       "al-nassr-u21-abdulrahman-sufyani: partita di coppa/nazionale 17011387 non recuperata (HTTP 404)",
@@ -19729,21 +19922,26 @@
       "al-nassr-u21-abdulrahman-sufyani: nessuna partita di campionato trovata per la stagione 2026-27 (dati esistenti lasciati intatti).",
       "al-nassr-u21-abdulraman-al-otaibi: nessuna partita di campionato trovata per la stagione 2026-27 (dati esistenti lasciati intatti).",
       "al-nassr-u21-bassam-abdullah-hazazi: elenco partite non recuperato (HTTP 404)",
-      "al-nassr-u21-rakan-ghamdi: squadra aggiornata da 23400 a 241802 (No team).",
       "al-nassr-u21-rakan-ghamdi: elenco partite non recuperato (HTTP 404)",
       "al-okhdood-saud-salem: partita del 2026-10-26 contro Al Anwar esclusa (Postponed).",
       "al-okhdood-saud-salem: partita del 2026-12-11 contro Al-Jeel esclusa (Postponed).",
-      "al-raed-u21-samer-al-marwani: squadra aggiornata da 241802 a 269199 (Al-Kholood).",
-      "al-riyadh-u21-hussain-al-raqwani: elenco partite non recuperato (HTTP 404)",
+      "al-okhdood-saud-salem: partita del 2026-12-17 contro Al Zulfi esclusa (Postponed).",
+      "al-riyadh-u21-hussain-al-raqwani: squadra aggiornata da 241802 a 168088 (Al-Riyadh).",
       "al-riyadh-u21-talal-al-shubili: elenco partite non recuperato (HTTP 404)",
       "al-shabab-u21-abdullah-majed: partita del 2026-12-11 contro Al Ula esclusa (Postponed).",
       "al-shabab-u21-abdullah-majed: partita del 2026-12-16 contro Al Orobah esclusa (Postponed).",
       "al-taawoun-u21-abdulmalik-al-harbi: partita del 2026-12-11 contro Al Anwar esclusa (Postponed).",
+      "al-taawoun-u21-abdulmalik-al-harbi: partita del 2026-12-18 contro Al Adalah esclusa (Postponed).",
+      "al-taawoun-u21-abdulrahman-al-ghamdi: partita del 2026-12-18 contro Al Faisaly esclusa (2nd half).",
+      "al-taawoun-u21-turki-al-shaifan: partita del 2026-12-17 contro Al-Najma SC esclusa (Postponed).",
       "al-ula-aseel-abdulrazzaq: partita del 2026-12-11 contro Al Wehda esclusa (Postponed).",
       "al-ula-aseel-abdulrazzaq: partita del 2026-12-16 contro Al Tai esclusa (Postponed).",
+      "al-zulfi-saud-al-tumbukti: partita del 2026-12-17 contro Al-Okhdood esclusa (Postponed).",
       "neom-u21-mohammed-al-hakim: stagioni passate non recuperate (HTTP 404)",
       "al-jabalin-yazeed-al-rushaidan: partita del 2026-12-11 contro Al Anwar esclusa (Postponed).",
+      "al-jabalin-yazeed-al-rushaidan: partita del 2026-12-18 contro Al Adalah esclusa (Postponed).",
       "jeddah-saad-nader-al-rashed: partita del 2026-12-12 contro Al Bukiryah esclusa (Postponed).",
+      "jeddah-saad-nader-al-rashed: partita del 2026-12-17 contro Al Anwar esclusa (Postponed).",
       "al-orobah-rayan-al-hazmi: partita del 2026-10-14 contro Hajer esclusa (Postponed).",
       "al-orobah-rayan-al-hazmi: partita del 2026-11-06 contro Al Adalah esclusa (Postponed).",
       "al-orobah-rayan-al-hazmi: partita del 2026-12-11 contro Al Jandal SC esclusa (Postponed).",
@@ -19764,10 +19962,13 @@
       "al-ula-yousef-al-honaifesh: partita del 2026-12-16 contro Al Tai esclusa (Postponed).",
       "hajer-basil-al-numayr: partita del 2026-10-14 contro Al Orobah esclusa (Postponed).",
       "hajer-basil-al-numayr: partita del 2026-12-12 contro Al Adalah esclusa (Postponed).",
+      "hajer-basil-al-numayr: partita del 2026-12-18 contro Damac FC esclusa (Postponed).",
       "al-adalah-jasim-al-bashah: partita del 2026-11-06 contro Al Orobah esclusa (Postponed).",
       "al-adalah-jasim-al-bashah: partita del 2026-12-12 contro Hajer esclusa (Postponed).",
+      "al-adalah-jasim-al-bashah: partita del 2026-12-18 contro Al Jabalin esclusa (Postponed).",
       "al-adalah-ali-al-abbad: partita del 2026-11-06 contro Al Orobah esclusa (Postponed).",
       "al-adalah-ali-al-abbad: partita del 2026-12-12 contro Hajer esclusa (Postponed).",
+      "al-adalah-ali-al-abbad: partita del 2026-12-18 contro Al Jabalin esclusa (Postponed).",
       "al-jeel-bader-al-saad: partita del 2026-10-21 contro Al Jandal SC esclusa (Postponed).",
       "al-jeel-bader-al-saad: partita del 2026-12-11 contro Al-Okhdood esclusa (Postponed).",
       "al-jeel-bader-al-saad: partita del 2026-12-16 contro Al Bukiryah esclusa (Postponed).",
@@ -19780,9 +19981,10 @@
       "al-raed-meshari-al-oufi: partita del 2026-12-12 contro Damac FC esclusa (Postponed).",
       "al-raed-meshari-al-oufi: partita del 2026-12-16 contro Al Jandal SC esclusa (Postponed).",
       "damac-fc-jawad-alhassan: partita del 2026-12-12 contro Al Raed esclusa (Postponed).",
-      "al-hajer-abdullah-al-dossary: squadra aggiornata da 229347 a 56029 (Hajer).",
+      "damac-fc-jawad-alhassan: partita del 2026-12-18 contro Hajer esclusa (Postponed).",
       "al-hajer-abdullah-al-dossary: partita del 2026-10-14 contro Al Orobah esclusa (Postponed).",
       "al-hajer-abdullah-al-dossary: partita del 2026-12-12 contro Al Adalah esclusa (Postponed).",
+      "al-hajer-abdullah-al-dossary: partita del 2026-12-18 contro Damac FC esclusa (Postponed).",
       "al-jeel-ahmed-kaabi: partita del 2026-10-21 contro Al Jandal SC esclusa (Postponed).",
       "al-jeel-ahmed-kaabi: partita del 2026-12-11 contro Al-Okhdood esclusa (Postponed).",
       "al-jeel-ahmed-kaabi: partita del 2026-12-16 contro Al Bukiryah esclusa (Postponed).",
@@ -19796,7 +19998,8 @@
       "al-ula-ali-ayyad-al-nakhli: stagioni passate non recuperate (HTTP 404)",
       "al-ula-ali-ayyad-al-nakhli: partita del 2026-12-11 contro Al Wehda esclusa (Postponed).",
       "al-ula-ali-ayyad-al-nakhli: partita del 2026-12-16 contro Al Tai esclusa (Postponed).",
-      "al-faisaly-abdulelah-nassief: stagioni passate non recuperate (HTTP 404)"
+      "al-faisaly-abdulelah-nassief: stagioni passate non recuperate (HTTP 404)",
+      "al-faisaly-abdulelah-nassief: partita del 2026-12-18 contro Al-Taawoun esclusa (2nd half)."
     ],
     "tm_transfers": [
       {
@@ -19806,11 +20009,11 @@
       }
     ],
     "tm_errors": [],
-    "tm_note": "Controllo Transfermarkt: 85 stagioni concordano (o gia' decise), 32 discrepanze da decidere, 11 senza dati su Transfermarkt, 0 abbinamenti da confermare, 1 possibili trasferimenti."
+    "tm_note": "Controllo Transfermarkt: 84 stagioni concordano (o gia' decise), 34 discrepanze da decidere, 11 senza dati su Transfermarkt, 0 abbinamenti da confermare, 1 possibili trasferimenti."
   },
   "crosscheck": {
     "al-ahli-u21-salem-abdullah__2025-26": {
-      "checked_at": "2026-12-17 10:50",
+      "checked_at": "2026-12-18 17:15",
       "status": "concorda",
       "sofascore": {
         "appearances": 3,
@@ -19837,7 +20040,7 @@
       "choice_fingerprint": null
     },
     "al-ettifaq-u21-abdullah-ziyad-al-ghamdi__2026-27": {
-      "checked_at": "2026-12-17 10:51",
+      "checked_at": "2026-12-18 17:16",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 0,
@@ -20065,7 +20268,7 @@
       "choice_fingerprint": null
     },
     "al-ettifaq-u21-abdullah-ziyad-al-ghamdi__2025-26": {
-      "checked_at": "2026-12-17 10:51",
+      "checked_at": "2026-12-18 17:16",
       "status": "discrepanza",
       "sofascore": null,
       "transfermarkt": {
@@ -20219,7 +20422,7 @@
       "choice_fingerprint": null
     },
     "al-ettifaq-u21-abudullah-al-bishi__2026-27": {
-      "checked_at": "2026-12-17 10:51",
+      "checked_at": "2026-12-18 17:16",
       "status": "concorda",
       "sofascore": {
         "appearances": 1,
@@ -20251,11 +20454,11 @@
       "choice_fingerprint": null
     },
     "al-ettifaq-u21-awad-dahal__2026-27": {
-      "checked_at": "2026-12-17 10:51",
+      "checked_at": "2026-12-18 17:16",
       "status": "discrepanza",
       "sofascore": {
-        "appearances": 6,
-        "minutes": 368,
+        "appearances": 7,
+        "minutes": 413,
         "goals": 0,
         "yellow": 0,
         "red": 0,
@@ -20263,8 +20466,8 @@
         "not_called": 7
       },
       "transfermarkt": {
-        "appearances": 6,
-        "minutes": 368,
+        "appearances": 7,
+        "minutes": 413,
         "goals": 0,
         "yellow": 1,
         "red": 0,
@@ -20300,12 +20503,12 @@
         }
       ],
       "games_note": null,
-      "fingerprint": "c87ee78e033f",
+      "fingerprint": "5ed3925597e6",
       "choice": null,
       "choice_fingerprint": null
     },
     "al-ettifaq-u21-awad-dahal__2025-26": {
-      "checked_at": "2026-12-17 10:51",
+      "checked_at": "2026-12-18 17:16",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 8,
@@ -20439,7 +20642,7 @@
       "choice_fingerprint": null
     },
     "al-ettifaq-u21-jalal-al-salem__2026-27": {
-      "checked_at": "2026-12-17 10:51",
+      "checked_at": "2026-12-18 17:16",
       "status": "concorda",
       "sofascore": {
         "appearances": 1,
@@ -20471,7 +20674,7 @@
       "choice_fingerprint": null
     },
     "al-ettifaq-u21-jalal-al-salem__2025-26": {
-      "checked_at": "2026-12-17 10:51",
+      "checked_at": "2026-12-18 17:16",
       "status": "concorda",
       "sofascore": {
         "appearances": 11,
@@ -20498,7 +20701,7 @@
       "choice_fingerprint": null
     },
     "al-ettifaq-u21-jalal-al-salem__2024-25": {
-      "checked_at": "2026-12-17 10:51",
+      "checked_at": "2026-12-18 17:16",
       "status": "concorda",
       "sofascore": {
         "appearances": 4,
@@ -20525,7 +20728,7 @@
       "choice_fingerprint": null
     },
     "al-faisaly-moyad-saleem__2026-27": {
-      "checked_at": "2026-12-17 10:51",
+      "checked_at": "2026-12-18 17:16",
       "status": "concorda",
       "sofascore": {
         "appearances": 0,
@@ -20557,7 +20760,7 @@
       "choice_fingerprint": null
     },
     "al-faisaly-moyad-saleem__2025-26": {
-      "checked_at": "2026-12-17 10:51",
+      "checked_at": "2026-12-18 17:16",
       "status": "concorda",
       "sofascore": {
         "appearances": 3,
@@ -20584,7 +20787,7 @@
       "choice_fingerprint": null
     },
     "al-faisaly-saud-haddad__2026-27": {
-      "checked_at": "2026-12-17 10:51",
+      "checked_at": "2026-12-18 17:16",
       "status": "concorda",
       "sofascore": {
         "appearances": 7,
@@ -20602,7 +20805,7 @@
         "yellow": 0,
         "red": 0,
         "bench": 6,
-        "not_called": 2
+        "not_called": 3
       },
       "differences": [],
       "not_called_common": {
@@ -20611,12 +20814,12 @@
       },
       "games": [],
       "games_note": null,
-      "fingerprint": "3cc06dde09b0",
+      "fingerprint": "efec047f1beb",
       "choice": null,
       "choice_fingerprint": null
     },
     "al-faisaly-saud-haddad__2025-26": {
-      "checked_at": "2026-12-17 10:51",
+      "checked_at": "2026-12-18 17:16",
       "status": "discrepanza",
       "sofascore": null,
       "transfermarkt": {
@@ -20653,7 +20856,7 @@
       "choice_fingerprint": null
     },
     "al-faisaly-wael-kadan__2026-27": {
-      "checked_at": "2026-12-17 10:51",
+      "checked_at": "2026-12-18 17:16",
       "status": "concorda",
       "sofascore": {
         "appearances": 1,
@@ -20685,7 +20888,7 @@
       "choice_fingerprint": null
     },
     "al-faisaly-wael-kadan__2025-26": {
-      "checked_at": "2026-12-17 10:51",
+      "checked_at": "2026-12-18 17:16",
       "status": "discrepanza",
       "sofascore": null,
       "transfermarkt": {
@@ -20722,7 +20925,7 @@
       "choice_fingerprint": null
     },
     "al-fateh-abdulaziz-al-fawaz__2026-27": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:16",
       "status": "concorda",
       "sofascore": {
         "appearances": 7,
@@ -20754,7 +20957,7 @@
       "choice_fingerprint": null
     },
     "al-fateh-abdulaziz-al-fawaz__2025-26": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:16",
       "status": "concorda",
       "sofascore": {
         "appearances": 16,
@@ -20781,7 +20984,7 @@
       "choice_fingerprint": null
     },
     "al-fateh-abdulaziz-al-suwailem__2026-27": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:16",
       "status": "concorda",
       "sofascore": {
         "appearances": 14,
@@ -20813,7 +21016,7 @@
       "choice_fingerprint": null
     },
     "al-fateh-abdulaziz-al-suwailem__2025-26": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:16",
       "status": "concorda",
       "sofascore": {
         "appearances": 17,
@@ -20840,7 +21043,7 @@
       "choice_fingerprint": null
     },
     "al-fayha-u21-ali-al-hussain__2026-27": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:16",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 14,
@@ -20951,7 +21154,7 @@
       "choice_fingerprint": null
     },
     "al-fayha-u21-ali-al-hussain__2025-26": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:16",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 18,
@@ -21190,7 +21393,7 @@
       "choice_fingerprint": null
     },
     "al-fayha-u21-ali-al-hussain__2024-25": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:16",
       "status": "concorda",
       "sofascore": {
         "appearances": 5,
@@ -21217,7 +21420,7 @@
       "choice_fingerprint": null
     },
     "al-hazem-u21-khalid-abduljawad__2024-25": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:16",
       "status": "discrepanza",
       "sofascore": null,
       "transfermarkt": {
@@ -21293,7 +21496,7 @@
       "choice_fingerprint": null
     },
     "al-hazem-u21-yazan-al-ruwaili__2026-27": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:16",
       "status": "concorda",
       "sofascore": {
         "appearances": 0,
@@ -21325,7 +21528,7 @@
       "choice_fingerprint": null
     },
     "al-hilal-u21-mohammed-al-sournouk__2026-27": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:17",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 0,
@@ -21334,7 +21537,7 @@
         "yellow": 0,
         "red": 0,
         "bench": 0,
-        "not_called": 14
+        "not_called": 15
       },
       "transfermarkt": {
         "appearances": 1,
@@ -21343,7 +21546,7 @@
         "yellow": 0,
         "red": 0,
         "bench": 0,
-        "not_called": 13
+        "not_called": 14
       },
       "differences": [
         "appearances",
@@ -21351,8 +21554,8 @@
         "not_called"
       ],
       "not_called_common": {
-        "sofascore": 14,
-        "transfermarkt": 13
+        "sofascore": 15,
+        "transfermarkt": 14
       },
       "games": [
         {
@@ -21376,12 +21579,12 @@
         }
       ],
       "games_note": null,
-      "fingerprint": "f41936c622eb",
+      "fingerprint": "0ffe556ba6da",
       "choice": null,
       "choice_fingerprint": null
     },
     "al-hilal-u21-mohammed-al-sournouk__2025-26": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:17",
       "status": "discrepanza",
       "sofascore": null,
       "transfermarkt": {
@@ -21535,7 +21738,7 @@
       "choice_fingerprint": null
     },
     "al-hilal-u21-saad-al-mutairi__2026-27": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:17",
       "status": "concorda",
       "sofascore": {
         "appearances": 1,
@@ -21567,7 +21770,7 @@
       "choice_fingerprint": null
     },
     "al-hilal-u21-saad-al-mutairi__2025-26": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:17",
       "status": "concorda",
       "sofascore": {
         "appearances": 2,
@@ -21594,7 +21797,7 @@
       "choice_fingerprint": null
     },
     "al-hilal-u21-sabri-dahal__2026-27": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:17",
       "status": "concorda",
       "sofascore": {
         "appearances": 6,
@@ -21602,7 +21805,7 @@
         "goals": 0,
         "yellow": 0,
         "red": 0,
-        "bench": 7,
+        "bench": 8,
         "not_called": 1
       },
       "transfermarkt": {
@@ -21611,7 +21814,7 @@
         "goals": 0,
         "yellow": 0,
         "red": 0,
-        "bench": 7,
+        "bench": 8,
         "not_called": 1
       },
       "differences": [],
@@ -21621,12 +21824,12 @@
       },
       "games": [],
       "games_note": null,
-      "fingerprint": "845d78adb3db",
+      "fingerprint": "02890a4a8acb",
       "choice": null,
       "choice_fingerprint": null
     },
     "al-hilal-u21-sabri-dahal__2025-26": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:17",
       "status": "concorda",
       "sofascore": {
         "appearances": 24,
@@ -21653,7 +21856,7 @@
       "choice_fingerprint": null
     },
     "al-hilal-u21-turki-al-ghumayl__2024-25": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:17",
       "status": "discrepanza",
       "sofascore": null,
       "transfermarkt": {
@@ -21690,7 +21893,7 @@
       "choice_fingerprint": null
     },
     "al-ittihad-mohammed-barnawi__2026-27": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:17",
       "status": "concorda",
       "sofascore": {
         "appearances": 1,
@@ -21699,7 +21902,7 @@
         "yellow": 0,
         "red": 0,
         "bench": 9,
-        "not_called": 4
+        "not_called": 5
       },
       "transfermarkt": {
         "appearances": 1,
@@ -21708,21 +21911,21 @@
         "yellow": 0,
         "red": 0,
         "bench": 9,
-        "not_called": 4
+        "not_called": 5
       },
       "differences": [],
       "not_called_common": {
-        "sofascore": 4,
-        "transfermarkt": 4
+        "sofascore": 5,
+        "transfermarkt": 5
       },
       "games": [],
       "games_note": null,
-      "fingerprint": "feba05d8a927",
+      "fingerprint": "7121874bd396",
       "choice": null,
       "choice_fingerprint": null
     },
     "al-ittihad-mohammed-barnawi__2025-26": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:17",
       "status": "concorda",
       "sofascore": {
         "appearances": 2,
@@ -21749,7 +21952,7 @@
       "choice_fingerprint": null
     },
     "al-ittihad-mohammed-barnawi__2024-25": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:17",
       "status": "concorda",
       "sofascore": {
         "appearances": 4,
@@ -21776,7 +21979,7 @@
       "choice_fingerprint": null
     },
     "al-ittihad-mohammed-fallatah__2026-27": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:17",
       "status": "concorda",
       "sofascore": {
         "appearances": 1,
@@ -21785,7 +21988,7 @@
         "yellow": 0,
         "red": 0,
         "bench": 2,
-        "not_called": 11
+        "not_called": 12
       },
       "transfermarkt": {
         "appearances": 1,
@@ -21794,21 +21997,21 @@
         "yellow": 0,
         "red": 0,
         "bench": 2,
-        "not_called": 10
+        "not_called": 11
       },
       "differences": [],
       "not_called_common": {
-        "sofascore": 10,
-        "transfermarkt": 10
+        "sofascore": 11,
+        "transfermarkt": 11
       },
       "games": [],
       "games_note": null,
-      "fingerprint": "9532f3763014",
+      "fingerprint": "67e21f2c453c",
       "choice": null,
       "choice_fingerprint": null
     },
     "al-ittihad-mohammed-fallatah__2025-26": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:17",
       "status": "concorda",
       "sofascore": {
         "appearances": 3,
@@ -21835,7 +22038,7 @@
       "choice_fingerprint": null
     },
     "al-ittihad-mohammed-fallatah__2024-25": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:17",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 1,
@@ -21878,7 +22081,7 @@
       "choice_fingerprint": null
     },
     "al-ittihad-u21-abdulaziz-al-shammari__2024-25": {
-      "checked_at": "2026-12-17 10:53",
+      "checked_at": "2026-12-18 17:17",
       "status": "discrepanza",
       "sofascore": null,
       "transfermarkt": {
@@ -21915,7 +22118,7 @@
       "choice_fingerprint": null
     },
     "al-ittihad-u21-farhah-ali-al-shamrani__2026-27": {
-      "checked_at": "2026-12-17 10:53",
+      "checked_at": "2026-12-18 17:17",
       "status": "discrepanza",
       "sofascore": null,
       "transfermarkt": {
@@ -21925,7 +22128,7 @@
         "yellow": 0,
         "red": 0,
         "bench": 4,
-        "not_called": 8
+        "not_called": 9
       },
       "differences": [
         "sofascore_missing"
@@ -21960,12 +22163,12 @@
         }
       ],
       "games_note": "Sofascore non ha il dettaglio partita per partita per questa stagione: qui sotto le partite giocate secondo Transfermarkt.",
-      "fingerprint": "06d378373112",
+      "fingerprint": "1ad3f6d779c1",
       "choice": null,
       "choice_fingerprint": null
     },
     "al-ittihad-u21-farhah-ali-al-shamrani__2024-25": {
-      "checked_at": "2026-12-17 10:53",
+      "checked_at": "2026-12-18 17:17",
       "status": "discrepanza",
       "sofascore": null,
       "transfermarkt": {
@@ -22132,7 +22335,7 @@
       "choice_fingerprint": null
     },
     "al-ittihad-u21-talal-haji__2026-27": {
-      "checked_at": "2026-12-17 10:53",
+      "checked_at": "2026-12-18 17:17",
       "status": "concorda",
       "sofascore": {
         "appearances": 0,
@@ -22164,7 +22367,7 @@
       "choice_fingerprint": null
     },
     "al-ittihad-u21-talal-haji__2025-26": {
-      "checked_at": "2026-12-17 10:53",
+      "checked_at": "2026-12-18 17:17",
       "status": "concorda",
       "sofascore": {
         "appearances": 7,
@@ -22191,7 +22394,7 @@
       "choice_fingerprint": null
     },
     "al-ittihad-u21-talal-haji__2024-25": {
-      "checked_at": "2026-12-17 10:53",
+      "checked_at": "2026-12-18 17:17",
       "status": "concorda",
       "sofascore": {
         "appearances": 10,
@@ -22218,11 +22421,11 @@
       "choice_fingerprint": null
     },
     "al-khaleej-thamer-al-khaibri__2026-27": {
-      "checked_at": "2026-12-17 10:53",
+      "checked_at": "2026-12-18 17:18",
       "status": "concorda",
       "sofascore": {
-        "appearances": 9,
-        "minutes": 368,
+        "appearances": 10,
+        "minutes": 378,
         "goals": 1,
         "yellow": 0,
         "red": 0,
@@ -22230,8 +22433,8 @@
         "not_called": 4
       },
       "transfermarkt": {
-        "appearances": 9,
-        "minutes": 362,
+        "appearances": 10,
+        "minutes": 372,
         "goals": 1,
         "yellow": 0,
         "red": 0,
@@ -22245,12 +22448,12 @@
       },
       "games": [],
       "games_note": null,
-      "fingerprint": "0855e2219b33",
+      "fingerprint": "038e4b6d5c2b",
       "choice": null,
       "choice_fingerprint": null
     },
     "al-khaleej-thamer-al-khaibri__2025-26": {
-      "checked_at": "2026-12-17 10:53",
+      "checked_at": "2026-12-18 17:18",
       "status": "concorda",
       "sofascore": {
         "appearances": 15,
@@ -22277,7 +22480,7 @@
       "choice_fingerprint": null
     },
     "al-khaleej-thamer-al-khaibri__2024-25": {
-      "checked_at": "2026-12-17 10:53",
+      "checked_at": "2026-12-18 17:18",
       "status": "concorda",
       "sofascore": {
         "appearances": 21,
@@ -22304,7 +22507,7 @@
       "choice_fingerprint": null
     },
     "al-kholood-hamed-al-shanqity__2026-27": {
-      "checked_at": "2026-12-17 10:53",
+      "checked_at": "2026-12-18 17:18",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 15,
@@ -22377,7 +22580,7 @@
       "choice_fingerprint": null
     },
     "al-kholood-hamed-al-shanqity__2025-26": {
-      "checked_at": "2026-12-17 10:53",
+      "checked_at": "2026-12-18 17:18",
       "status": "concorda",
       "sofascore": {
         "appearances": 1,
@@ -22404,7 +22607,7 @@
       "choice_fingerprint": null
     },
     "al-kholood-hamed-al-shanqity__2024-25": {
-      "checked_at": "2026-12-17 10:53",
+      "checked_at": "2026-12-18 17:18",
       "status": "concorda",
       "sofascore": {
         "appearances": 3,
@@ -22431,7 +22634,7 @@
       "choice_fingerprint": null
     },
     "al-kholood-u21-rakan-bin-jamaan__2026-27": {
-      "checked_at": "2026-12-17 10:53",
+      "checked_at": "2026-12-18 17:18",
       "status": "concorda",
       "sofascore": {
         "appearances": 0,
@@ -22463,7 +22666,7 @@
       "choice_fingerprint": null
     },
     "al-kholood-u21-rakan-bin-jamaan__2025-26": {
-      "checked_at": "2026-12-17 10:53",
+      "checked_at": "2026-12-18 17:18",
       "status": "concorda",
       "sofascore": {
         "appearances": 1,
@@ -22490,7 +22693,7 @@
       "choice_fingerprint": null
     },
     "al-kholood-yazan-madani__2026-27": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "concorda",
       "sofascore": {
         "appearances": 3,
@@ -22522,7 +22725,7 @@
       "choice_fingerprint": null
     },
     "al-kholood-yazan-madani__2025-26": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "concorda",
       "sofascore": {
         "appearances": 3,
@@ -22549,7 +22752,7 @@
       "choice_fingerprint": null
     },
     "al-nassr-u21-abdulraman-al-otaibi__2026-27": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "discrepanza",
       "sofascore": null,
       "transfermarkt": {
@@ -22586,7 +22789,7 @@
       "choice_fingerprint": null
     },
     "al-nassr-u21-awad-aman__2026-27": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 8,
@@ -22678,7 +22881,7 @@
       "choice_fingerprint": null
     },
     "al-nassr-u21-awad-aman__2024-25": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "concorda",
       "sofascore": {
         "appearances": 1,
@@ -22705,7 +22908,7 @@
       "choice_fingerprint": null
     },
     "al-nassr-u21-saad-haqawi__2026-27": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "concorda",
       "sofascore": {
         "appearances": 2,
@@ -22737,7 +22940,7 @@
       "choice_fingerprint": null
     },
     "al-nassr-u21-saad-haqawi__2024-25": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "concorda",
       "sofascore": {
         "appearances": 5,
@@ -22764,7 +22967,7 @@
       "choice_fingerprint": null
     },
     "al-okhdood-saud-salem__2026-27": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 11,
@@ -22837,7 +23040,7 @@
       "choice_fingerprint": null
     },
     "al-okhdood-saud-salem__2025-26": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "concorda",
       "sofascore": {
         "appearances": 5,
@@ -22864,7 +23067,7 @@
       "choice_fingerprint": null
     },
     "al-okhdood-saud-salem__2024-25": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "concorda",
       "sofascore": {
         "appearances": 6,
@@ -22891,7 +23094,7 @@
       "choice_fingerprint": null
     },
     "al-quadisiah-u21-ahmed-al-siyahi__2026-27": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "concorda",
       "sofascore": {
         "appearances": 3,
@@ -22923,7 +23126,7 @@
       "choice_fingerprint": null
     },
     "al-quadisiah-u21-ahmed-al-siyahi__2025-26": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "concorda",
       "sofascore": {
         "appearances": 19,
@@ -22950,7 +23153,7 @@
       "choice_fingerprint": null
     },
     "al-quadisiah-u21-eyad-housa__2026-27": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "concorda",
       "sofascore": {
         "appearances": 6,
@@ -22982,7 +23185,7 @@
       "choice_fingerprint": null
     },
     "al-quadisiah-u21-eyad-housa__2025-26": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "concorda",
       "sofascore": {
         "appearances": 3,
@@ -23009,7 +23212,7 @@
       "choice_fingerprint": null
     },
     "al-quadisiah-u21-sultan-harun__2026-27": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 9,
@@ -23122,7 +23325,7 @@
       "choice_fingerprint": null
     },
     "al-quadisiah-u21-sultan-harun__2025-26": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 18,
@@ -23373,7 +23576,7 @@
       "choice_fingerprint": null
     },
     "al-riyadh-u21-essam-bahri__2026-27": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 10,
@@ -23381,7 +23584,7 @@
         "goals": 0,
         "yellow": 0,
         "red": 0,
-        "bench": 3,
+        "bench": 4,
         "not_called": 1
       },
       "transfermarkt": {
@@ -23390,7 +23593,7 @@
         "goals": 0,
         "yellow": 1,
         "red": 0,
-        "bench": 3,
+        "bench": 4,
         "not_called": 1
       },
       "differences": [
@@ -23460,12 +23663,12 @@
         }
       ],
       "games_note": null,
-      "fingerprint": "53b8efe0abc4",
+      "fingerprint": "2be4d2bc3e54",
       "choice": null,
       "choice_fingerprint": null
     },
     "al-riyadh-u21-essam-bahri__2025-26": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "concorda",
       "sofascore": {
         "appearances": 7,
@@ -23492,7 +23695,7 @@
       "choice_fingerprint": null
     },
     "al-riyadh-u21-essam-bahri__2024-25": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 1,
@@ -23535,7 +23738,7 @@
       "choice_fingerprint": null
     },
     "al-riyadh-u21-hussain-al-raqwani__2026-27": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "concorda",
       "sofascore": {
         "appearances": 6,
@@ -23543,8 +23746,8 @@
         "goals": 0,
         "yellow": 0,
         "red": 0,
-        "bench": 4,
-        "not_called": 2
+        "bench": 5,
+        "not_called": 4
       },
       "transfermarkt": {
         "appearances": 6,
@@ -23552,22 +23755,22 @@
         "goals": 0,
         "yellow": 0,
         "red": 0,
-        "bench": 4,
-        "not_called": 3
+        "bench": 5,
+        "not_called": 4
       },
       "differences": [],
       "not_called_common": {
-        "sofascore": 2,
-        "transfermarkt": 2
+        "sofascore": 4,
+        "transfermarkt": 4
       },
       "games": [],
       "games_note": null,
-      "fingerprint": "f8a39c3f2280",
+      "fingerprint": "f3d7dc3170bb",
       "choice": null,
       "choice_fingerprint": null
     },
     "al-riyadh-u21-hussain-al-raqwani__2024-25": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 22,
@@ -23883,11 +24086,11 @@
       "choice_fingerprint": null
     },
     "al-riyadh-u21-sultan-al-essa__2026-27": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "discrepanza",
       "sofascore": {
-        "appearances": 10,
-        "minutes": 738,
+        "appearances": 11,
+        "minutes": 783,
         "goals": 0,
         "yellow": 0,
         "red": 0,
@@ -23895,8 +24098,8 @@
         "not_called": 4
       },
       "transfermarkt": {
-        "appearances": 10,
-        "minutes": 738,
+        "appearances": 11,
+        "minutes": 783,
         "goals": 0,
         "yellow": 2,
         "red": 0,
@@ -23951,12 +24154,12 @@
         }
       ],
       "games_note": null,
-      "fingerprint": "a2b4e65e54da",
+      "fingerprint": "c37c2fba6eaa",
       "choice": null,
       "choice_fingerprint": null
     },
     "al-riyadh-u21-sultan-al-essa__2025-26": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "concorda",
       "sofascore": {
         "appearances": 11,
@@ -23983,7 +24186,7 @@
       "choice_fingerprint": null
     },
     "al-riyadh-u21-sultan-al-essa__2024-25": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "discrepanza",
       "sofascore": null,
       "transfermarkt": {
@@ -24033,7 +24236,7 @@
       "choice_fingerprint": null
     },
     "al-riyadh-u21-talal-al-shubili__2025-26": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "concorda",
       "sofascore": {
         "appearances": 4,
@@ -24060,7 +24263,7 @@
       "choice_fingerprint": null
     },
     "al-riyadh-u21-talal-al-shubili__2024-25": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 1,
@@ -24103,7 +24306,7 @@
       "choice_fingerprint": null
     },
     "al-shabab-u21-abdulaziz-al-hadhood__2026-27": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:19",
       "status": "concorda",
       "sofascore": {
         "appearances": 0,
@@ -24135,7 +24338,7 @@
       "choice_fingerprint": null
     },
     "al-shabab-u21-abdulaziz-al-hadhood__2024-25": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:19",
       "status": "concorda",
       "sofascore": {
         "appearances": 1,
@@ -24162,7 +24365,7 @@
       "choice_fingerprint": null
     },
     "al-taawoun-u21-abdulrahman-al-ghamdi__2026-27": {
-      "checked_at": "2026-12-17 10:55",
+      "checked_at": "2026-12-18 17:19",
       "status": "concorda",
       "sofascore": {
         "appearances": 0,
@@ -24180,7 +24383,7 @@
         "yellow": 0,
         "red": 0,
         "bench": 3,
-        "not_called": 12
+        "not_called": 13
       },
       "differences": [],
       "not_called_common": {
@@ -24189,12 +24392,12 @@
       },
       "games": [],
       "games_note": null,
-      "fingerprint": "2bf82a9cbf43",
+      "fingerprint": "1fdea3c6ad2e",
       "choice": null,
       "choice_fingerprint": null
     },
     "al-taawoun-u21-abdulrahman-al-ghamdi__2025-26": {
-      "checked_at": "2026-12-17 10:55",
+      "checked_at": "2026-12-18 17:19",
       "status": "concorda",
       "sofascore": {
         "appearances": 9,
@@ -24221,7 +24424,7 @@
       "choice_fingerprint": null
     },
     "al-taawoun-u21-abdulrahman-al-ghamdi__2024-25": {
-      "checked_at": "2026-12-17 10:55",
+      "checked_at": "2026-12-18 17:19",
       "status": "concorda",
       "sofascore": {
         "appearances": 1,
@@ -24248,7 +24451,7 @@
       "choice_fingerprint": null
     },
     "al-taawoun-u21-turki-al-shaifan__2026-27": {
-      "checked_at": "2026-12-17 10:55",
+      "checked_at": "2026-12-18 17:20",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 11,
@@ -24321,7 +24524,7 @@
       "choice_fingerprint": null
     },
     "al-ula-aseel-abdulrazzaq__2026-27": {
-      "checked_at": "2026-12-17 10:55",
+      "checked_at": "2026-12-18 17:20",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 0,
@@ -24607,7 +24810,7 @@
       "choice_fingerprint": null
     },
     "al-ula-aseel-abdulrazzaq__2025-26": {
-      "checked_at": "2026-12-17 10:55",
+      "checked_at": "2026-12-18 17:20",
       "status": "discrepanza",
       "sofascore": null,
       "transfermarkt": {
@@ -24813,7 +25016,7 @@
       "choice_fingerprint": null
     },
     "al-zulfi-saud-al-tumbukti__2026-27": {
-      "checked_at": "2026-12-17 10:55",
+      "checked_at": "2026-12-18 17:20",
       "status": "concorda",
       "sofascore": {
         "appearances": 0,
@@ -24845,7 +25048,7 @@
       "choice_fingerprint": null
     },
     "al-zulfi-saud-al-tumbukti__2025-26": {
-      "checked_at": "2026-12-17 10:55",
+      "checked_at": "2026-12-18 17:20",
       "status": "concorda",
       "sofascore": {
         "appearances": 3,
@@ -24872,7 +25075,7 @@
       "choice_fingerprint": null
     },
     "al-zulfi-saud-al-tumbukti__2024-25": {
-      "checked_at": "2026-12-17 10:55",
+      "checked_at": "2026-12-18 17:20",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 1,
@@ -24915,7 +25118,7 @@
       "choice_fingerprint": null
     },
     "neom-u21-khalid-al-rammah__2026-27": {
-      "checked_at": "2026-12-17 10:55",
+      "checked_at": "2026-12-18 17:20",
       "status": "concorda",
       "sofascore": {
         "appearances": 0,
@@ -24947,7 +25150,7 @@
       "choice_fingerprint": null
     },
     "neom-u21-khalid-al-rammah__2025-26": {
-      "checked_at": "2026-12-17 10:55",
+      "checked_at": "2026-12-18 17:20",
       "status": "concorda",
       "sofascore": {
         "appearances": 9,
@@ -24974,7 +25177,7 @@
       "choice_fingerprint": null
     },
     "neom-u21-khalid-al-rammah__2024-25": {
-      "checked_at": "2026-12-17 10:55",
+      "checked_at": "2026-12-18 17:20",
       "status": "concorda",
       "sofascore": {
         "appearances": 6,
@@ -25001,7 +25204,7 @@
       "choice_fingerprint": null
     },
     "neom-u21-mohammed-al-hakim__2026-27": {
-      "checked_at": "2026-12-17 10:55",
+      "checked_at": "2026-12-18 17:20",
       "status": "concorda",
       "sofascore": {
         "appearances": 0,
@@ -25033,7 +25236,7 @@
       "choice_fingerprint": null
     },
     "al-jabalin-yazeed-al-rushaidan__2026-27": {
-      "checked_at": "2026-12-17 10:55",
+      "checked_at": "2026-12-18 17:20",
       "status": "concorda",
       "sofascore": {
         "appearances": 2,
@@ -25065,7 +25268,7 @@
       "choice_fingerprint": null
     },
     "al-jabalin-yazeed-al-rushaidan__2025-26": {
-      "checked_at": "2026-12-17 10:55",
+      "checked_at": "2026-12-18 17:20",
       "status": "concorda",
       "sofascore": {
         "appearances": 3,
@@ -25092,7 +25295,7 @@
       "choice_fingerprint": null
     },
     "jeddah-saad-nader-al-rashed__2026-27": {
-      "checked_at": "2026-12-17 10:55",
+      "checked_at": "2026-12-18 17:20",
       "status": "concorda",
       "sofascore": {
         "appearances": 3,
@@ -25124,7 +25327,7 @@
       "choice_fingerprint": null
     },
     "al-orobah-rayan-al-hazmi__2026-27": {
-      "checked_at": "2026-12-17 10:56",
+      "checked_at": "2026-12-18 17:20",
       "status": "concorda",
       "sofascore": {
         "appearances": 4,
@@ -25156,7 +25359,7 @@
       "choice_fingerprint": null
     },
     "al-orobah-rayan-al-hazmi__2025-26": {
-      "checked_at": "2026-12-17 10:56",
+      "checked_at": "2026-12-18 17:20",
       "status": "concorda",
       "sofascore": {
         "appearances": 10,
@@ -25183,7 +25386,7 @@
       "choice_fingerprint": null
     },
     "al-orobah-faris-al-zubaidi__2026-27": {
-      "checked_at": "2026-12-17 10:56",
+      "checked_at": "2026-12-18 17:21",
       "status": "concorda",
       "sofascore": {
         "appearances": 6,
@@ -25215,7 +25418,7 @@
       "choice_fingerprint": null
     },
     "al-orobah-faris-al-zubaidi__2025-26": {
-      "checked_at": "2026-12-17 10:56",
+      "checked_at": "2026-12-18 17:21",
       "status": "concorda",
       "sofascore": {
         "appearances": 1,
@@ -25242,7 +25445,7 @@
       "choice_fingerprint": null
     },
     "al-orobah-raed-faraj__2026-27": {
-      "checked_at": "2026-12-17 10:56",
+      "checked_at": "2026-12-18 17:21",
       "status": "concorda",
       "sofascore": {
         "appearances": 1,
@@ -25274,7 +25477,7 @@
       "choice_fingerprint": null
     },
     "al-ula-yousef-al-honaifesh__2026-27": {
-      "checked_at": "2026-12-17 10:56",
+      "checked_at": "2026-12-18 17:21",
       "status": "concorda",
       "sofascore": {
         "appearances": 10,
@@ -25306,7 +25509,7 @@
       "choice_fingerprint": null
     },
     "al-ula-yousef-al-honaifesh__2024-25": {
-      "checked_at": "2026-12-17 10:56",
+      "checked_at": "2026-12-18 17:21",
       "status": "discrepanza",
       "sofascore": null,
       "transfermarkt": {
@@ -25629,7 +25832,7 @@
       "choice_fingerprint": null
     },
     "hajer-basil-al-numayr__2026-27": {
-      "checked_at": "2026-12-17 10:56",
+      "checked_at": "2026-12-18 17:21",
       "status": "concorda",
       "sofascore": {
         "appearances": 6,
@@ -25661,7 +25864,7 @@
       "choice_fingerprint": null
     },
     "al-adalah-jasim-al-bashah__2026-27": {
-      "checked_at": "2026-12-17 10:56",
+      "checked_at": "2026-12-18 17:21",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 5,
@@ -25715,7 +25918,7 @@
       "choice_fingerprint": null
     },
     "al-adalah-ali-al-abbad__2026-27": {
-      "checked_at": "2026-12-17 10:56",
+      "checked_at": "2026-12-18 17:21",
       "status": "concorda",
       "sofascore": {
         "appearances": 4,
@@ -25747,7 +25950,7 @@
       "choice_fingerprint": null
     },
     "al-jeel-bader-al-saad__2026-27": {
-      "checked_at": "2026-12-17 10:56",
+      "checked_at": "2026-12-18 17:21",
       "status": "concorda",
       "sofascore": {
         "appearances": 10,
@@ -25779,7 +25982,7 @@
       "choice_fingerprint": null
     },
     "al-jeel-ali-kaabi__2026-27": {
-      "checked_at": "2026-12-17 10:56",
+      "checked_at": "2026-12-18 17:21",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 0,
@@ -26083,7 +26286,7 @@
       "choice_fingerprint": null
     },
     "al-tai-muhannad-al-harthi__2026-27": {
-      "checked_at": "2026-12-17 10:56",
+      "checked_at": "2026-12-18 17:21",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 6,
@@ -26137,7 +26340,7 @@
       "choice_fingerprint": null
     },
     "al-raed-meshari-al-oufi__2026-27": {
-      "checked_at": "2026-12-17 10:56",
+      "checked_at": "2026-12-18 17:21",
       "status": "concorda",
       "sofascore": {
         "appearances": 8,
@@ -26169,7 +26372,7 @@
       "choice_fingerprint": null
     },
     "al-raed-meshari-al-oufi__2024-25": {
-      "checked_at": "2026-12-17 10:56",
+      "checked_at": "2026-12-18 17:21",
       "status": "concorda",
       "sofascore": {
         "appearances": 2,
@@ -26196,7 +26399,7 @@
       "choice_fingerprint": null
     },
     "damac-fc-jawad-alhassan__2026-27": {
-      "checked_at": "2026-12-17 10:56",
+      "checked_at": "2026-12-18 17:21",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 14,
@@ -26307,7 +26510,7 @@
       "choice_fingerprint": null
     },
     "damac-fc-jawad-alhassan__2025-26": {
-      "checked_at": "2026-12-17 10:56",
+      "checked_at": "2026-12-18 17:21",
       "status": "concorda",
       "sofascore": {
         "appearances": 1,
@@ -26334,7 +26537,7 @@
       "choice_fingerprint": null
     },
     "damac-fc-jawad-alhassan__2024-25": {
-      "checked_at": "2026-12-17 10:56",
+      "checked_at": "2026-12-18 17:21",
       "status": "concorda",
       "sofascore": {
         "appearances": 2,
@@ -26361,7 +26564,7 @@
       "choice_fingerprint": null
     },
     "al-hazem-u21-khalid-abduljawad__2026-27": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:16",
       "status": "concorda",
       "sofascore": {
         "appearances": 3,
@@ -26393,7 +26596,7 @@
       "choice_fingerprint": null
     },
     "al-hilal-u21-rayan-al-ghamdi__2026-27": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:17",
       "status": "concorda",
       "sofascore": {
         "appearances": 0,
@@ -26425,7 +26628,7 @@
       "choice_fingerprint": null
     },
     "abha-nawaf-al-ghulaimish__2026-27": {
-      "checked_at": "2026-12-17 10:56",
+      "checked_at": "2026-12-18 17:21",
       "status": "concorda",
       "sofascore": {
         "appearances": 2,
@@ -26434,7 +26637,7 @@
         "yellow": 0,
         "red": 0,
         "bench": 1,
-        "not_called": 12
+        "not_called": 13
       },
       "transfermarkt": {
         "appearances": 2,
@@ -26443,21 +26646,21 @@
         "yellow": 0,
         "red": 0,
         "bench": 1,
-        "not_called": 12
+        "not_called": 13
       },
       "differences": [],
       "not_called_common": {
-        "sofascore": 12,
-        "transfermarkt": 12
+        "sofascore": 13,
+        "transfermarkt": 13
       },
       "games": [],
       "games_note": null,
-      "fingerprint": "4483d35baf58",
+      "fingerprint": "dc4af0ab7b68",
       "choice": null,
       "choice_fingerprint": null
     },
     "abha-nawaf-al-ghulaimish__2025-26": {
-      "checked_at": "2026-12-17 10:56",
+      "checked_at": "2026-12-18 17:21",
       "status": "concorda",
       "sofascore": {
         "appearances": 6,
@@ -26484,7 +26687,7 @@
       "choice_fingerprint": null
     },
     "abha-nawaf-al-ghulaimish__2024-25": {
-      "checked_at": "2026-12-17 10:56",
+      "checked_at": "2026-12-18 17:21",
       "status": "concorda",
       "sofascore": {
         "appearances": 11,
@@ -26511,7 +26714,7 @@
       "choice_fingerprint": null
     },
     "al-taawoun-u21-abdulmalik-al-harbi__2026-27": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:19",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 7,
@@ -26565,7 +26768,7 @@
       "choice_fingerprint": null
     },
     "al-taawoun-u21-abdulmalik-al-harbi__2025-26": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:19",
       "status": "concorda",
       "sofascore": {
         "appearances": 2,
@@ -26592,7 +26795,7 @@
       "choice_fingerprint": null
     },
     "al-taawoun-u21-abdulmalik-al-harbi__2024-25": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:19",
       "status": "concorda",
       "sofascore": {
         "appearances": 3,
@@ -26619,7 +26822,7 @@
       "choice_fingerprint": null
     },
     "al-hilal-u21-meshal-al-dawoud__2026-27": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:17",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 0,
@@ -26628,7 +26831,7 @@
         "yellow": 0,
         "red": 0,
         "bench": 0,
-        "not_called": 14
+        "not_called": 15
       },
       "transfermarkt": {
         "appearances": 2,
@@ -26766,12 +26969,12 @@
         }
       ],
       "games_note": null,
-      "fingerprint": "5c6586f2bcc7",
+      "fingerprint": "3e9a3fef1452",
       "choice": null,
       "choice_fingerprint": null
     },
     "al-hilal-u21-meshal-al-dawoud__2025-26": {
-      "checked_at": "2026-12-17 10:52",
+      "checked_at": "2026-12-18 17:17",
       "status": "discrepanza",
       "sofascore": null,
       "transfermarkt": {
@@ -26821,7 +27024,7 @@
       "choice_fingerprint": null
     },
     "al-raed-u21-samer-al-marwani__2026-27": {
-      "checked_at": "2026-12-17 10:54",
+      "checked_at": "2026-12-18 17:18",
       "status": "concorda",
       "sofascore": {
         "appearances": 0,
@@ -26853,7 +27056,7 @@
       "choice_fingerprint": null
     },
     "al-tai-saleh-al-shammari__2026-27": {
-      "checked_at": "2026-12-17 10:56",
+      "checked_at": "2026-12-18 17:21",
       "status": "concorda",
       "sofascore": {
         "appearances": 0,
@@ -26885,7 +27088,7 @@
       "choice_fingerprint": null
     },
     "al-tai-saleh-al-shammari__2025-26": {
-      "checked_at": "2026-12-17 10:56",
+      "checked_at": "2026-12-18 17:21",
       "status": "concorda",
       "sofascore": {
         "appearances": 5,
@@ -26912,7 +27115,7 @@
       "choice_fingerprint": null
     },
     "al-diriyah-abdulelah-al-jafari__2025-26": {
-      "checked_at": "2026-12-17 10:50",
+      "checked_at": "2026-12-18 17:15",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 6,
@@ -26942,7 +27145,7 @@
       "choice_fingerprint": null
     },
     "al-diriyah-abdulelah-al-jafari__2024-25": {
-      "checked_at": "2026-12-17 10:50",
+      "checked_at": "2026-12-18 17:15",
       "status": "discrepanza",
       "sofascore": {
         "appearances": 1,
@@ -26971,8 +27174,8 @@
       "choice_fingerprint": null
     },
     "al-faisaly-abdulelah-nassief__2026-27": {
-      "checked_at": "2026-12-17 10:56",
-      "status": "concorda",
+      "checked_at": "2026-12-18 17:21",
+      "status": "discrepanza",
       "sofascore": {
         "appearances": 0,
         "minutes": 0,
@@ -26988,17 +27191,122 @@
         "goals": 0,
         "yellow": 0,
         "red": 0,
-        "bench": 3,
+        "bench": 4,
         "not_called": 12
       },
-      "differences": [],
+      "differences": [
+        "bench"
+      ],
       "not_called_common": {
         "sofascore": 12,
         "transfermarkt": 12
       },
-      "games": [],
+      "games": [
+        {
+          "date": "2026-12-18",
+          "kind": "solo_transfermarkt",
+          "opponent": "Al-Taawoun FC",
+          "sofascore": null,
+          "transfermarkt": {
+            "status": "panchina",
+            "minutes": 0,
+            "goals": 0,
+            "yellow": 0,
+            "red": 0
+          }
+        }
+      ],
       "games_note": null,
-      "fingerprint": "2bf82a9cbf43",
+      "fingerprint": "4ddcb19af0a8",
+      "choice": null,
+      "choice_fingerprint": null
+    },
+    "al-ittihad-u21-suhayb-al-hawsawi__2026-27": {
+      "checked_at": "2026-12-18 17:17",
+      "status": "discrepanza",
+      "sofascore": {
+        "appearances": 1,
+        "minutes": 11,
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "bench": 3,
+        "not_called": 11
+      },
+      "transfermarkt": {
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "yellow": 0,
+        "red": 0,
+        "bench": 0,
+        "not_called": 0
+      },
+      "differences": [
+        "appearances",
+        "minutes",
+        "bench"
+      ],
+      "not_called_common": {
+        "sofascore": 0,
+        "transfermarkt": 0
+      },
+      "games": [
+        {
+          "date": "2026-10-30",
+          "kind": "solo_sofascore",
+          "opponent": "Abha",
+          "sofascore": {
+            "status": "panchina",
+            "minutes": 0,
+            "goals": 0,
+            "yellow": 0,
+            "red": 0
+          },
+          "transfermarkt": null
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "solo_sofascore",
+          "opponent": "Al-Khaleej",
+          "sofascore": {
+            "status": "panchina",
+            "minutes": 0,
+            "goals": 0,
+            "yellow": 0,
+            "red": 0
+          },
+          "transfermarkt": null
+        },
+        {
+          "date": "2026-12-11",
+          "kind": "solo_sofascore",
+          "opponent": "Al-Ahli",
+          "sofascore": {
+            "status": "panchina",
+            "minutes": 0,
+            "goals": 0,
+            "yellow": 0,
+            "red": 0
+          },
+          "transfermarkt": null
+        },
+        {
+          "date": "2026-12-17",
+          "kind": "solo_sofascore",
+          "opponent": "Al-Riyadh",
+          "sofascore": {
+            "status": "subentrato",
+            "minutes": 11,
+            "goals": 0,
+            "yellow": 0,
+            "red": 0
+          },
+          "transfermarkt": null
+        }
+      ],
+      "games_note": null,
+      "fingerprint": "69b75594b3e7",
       "choice": null,
       "choice_fingerprint": null
     }
@@ -27262,7 +27570,7 @@
       "player_id": "al-ula-aseel-abdulrazzaq",
       "season": "2026-27",
       "source": "transfermarkt_local",
-      "note": "Aggiornato in locale da Transfermarkt il 2026-12-17 10:56.",
+      "note": "Aggiornato in locale da Transfermarkt il 2026-12-18 17:21.",
       "other_matches": [
         {
           "date": "2026-08-19",
@@ -27551,7 +27859,7 @@
       "player_id": "al-ula-aseel-abdulrazzaq",
       "season": "2025-26",
       "source": "transfermarkt_local",
-      "note": "Aggiornato in locale da Transfermarkt il 2026-12-17 10:56."
+      "note": "Aggiornato in locale da Transfermarkt il 2026-12-18 17:21."
     },
     "al-jeel-ali-kaabi__2026-27": {
       "matches": [
@@ -27713,7 +28021,7 @@
       "player_id": "al-jeel-ali-kaabi",
       "season": "2026-27",
       "source": "transfermarkt_local",
-      "note": "Aggiornato in locale da Transfermarkt il 2026-12-17 10:56."
+      "note": "Aggiornato in locale da Transfermarkt il 2026-12-18 17:21."
     },
     "al-jeel-ali-kaabi__2024-25": {
       "matches": [
@@ -27864,7 +28172,7 @@
       "player_id": "al-jeel-ali-kaabi",
       "season": "2024-25",
       "source": "transfermarkt_local",
-      "note": "Aggiornato in locale da Transfermarkt il 2026-12-17 10:56."
+      "note": "Aggiornato in locale da Transfermarkt il 2026-12-18 17:21."
     },
     "al-ettifaq-u21-abdullah-ziyad-al-ghamdi__2026-27": {
       "matches": [
@@ -28048,7 +28356,7 @@
       "player_id": "al-ettifaq-u21-abdullah-ziyad-al-ghamdi",
       "season": "2026-27",
       "source": "transfermarkt_local",
-      "note": "Aggiornato in locale da Transfermarkt il 2026-12-17 10:56.",
+      "note": "Aggiornato in locale da Transfermarkt il 2026-12-18 17:21.",
       "other_matches": [
         {
           "date": "2026-08-18",
@@ -28447,7 +28755,7 @@
       "player_id": "al-ettifaq-u21-abdullah-ziyad-al-ghamdi",
       "season": "2025-26",
       "source": "transfermarkt_local",
-      "note": "Aggiornato in locale da Transfermarkt il 2026-12-17 10:56."
+      "note": "Aggiornato in locale da Transfermarkt il 2026-12-18 17:21."
     },
     "al-ettifaq-u21-abdullah-ziyad-al-ghamdi__2024-25": {
       "matches": [
@@ -28466,7 +28774,7 @@
       "player_id": "al-ettifaq-u21-abdullah-ziyad-al-ghamdi",
       "season": "2024-25",
       "source": "transfermarkt_local",
-      "note": "Aggiornato in locale da Transfermarkt il 2026-12-17 10:56."
+      "note": "Aggiornato in locale da Transfermarkt il 2026-12-18 17:21."
     },
     "al-hilal-u21-meshal-al-dawoud__2026-27": {
       "matches": [
@@ -28617,7 +28925,7 @@
       "player_id": "al-hilal-u21-meshal-al-dawoud",
       "season": "2026-27",
       "source": "transfermarkt_local",
-      "note": "Aggiornato in locale da Transfermarkt il 2026-12-17 10:56.",
+      "note": "Aggiornato in locale da Transfermarkt il 2026-12-18 17:21.",
       "other_matches": [
         {
           "date": "2026-08-17",
@@ -29058,7 +29366,7 @@
       "player_id": "al-hilal-u21-meshal-al-dawoud",
       "season": "2025-26",
       "source": "transfermarkt_local",
-      "note": "Aggiornato in locale da Transfermarkt il 2026-12-17 10:56."
+      "note": "Aggiornato in locale da Transfermarkt il 2026-12-18 17:21."
     },
     "al-ittihad-u21-farhah-ali-al-shamrani__2026-27": {
       "matches": [
@@ -29215,12 +29523,23 @@
           "goals": 0,
           "yellow": 0,
           "red": 0
+        },
+        {
+          "date": "2026-12-17",
+          "opponent": "Al-Riyadh SC",
+          "home_away": "away",
+          "status": "non_convocato",
+          "minutes": 0,
+          "rating": null,
+          "goals": 0,
+          "yellow": 0,
+          "red": 0
         }
       ],
       "player_id": "al-ittihad-u21-farhah-ali-al-shamrani",
       "season": "2026-27",
       "source": "transfermarkt_local",
-      "note": "Aggiornato in locale da Transfermarkt il 2026-12-17 10:56.",
+      "note": "Aggiornato in locale da Transfermarkt il 2026-12-18 17:21.",
       "other_matches": [
         {
           "date": "2026-08-11",
@@ -29709,7 +30028,7 @@
       "player_id": "al-ittihad-u21-farhah-ali-al-shamrani",
       "season": "2025-26",
       "source": "transfermarkt_local",
-      "note": "Aggiornato in locale da Transfermarkt il 2026-12-17 10:56."
+      "note": "Aggiornato in locale da Transfermarkt il 2026-12-18 17:21."
     },
     "al-ittihad-u21-farhah-ali-al-shamrani__2024-25": {
       "matches": [
@@ -30091,7 +30410,7 @@
       "player_id": "al-ittihad-u21-farhah-ali-al-shamrani",
       "season": "2024-25",
       "source": "transfermarkt_local",
-      "note": "Aggiornato in locale da Transfermarkt il 2026-12-17 10:56."
+      "note": "Aggiornato in locale da Transfermarkt il 2026-12-18 17:21."
     },
     "al-okhdood-saud-salem__2026-27": {
       "matches": [
@@ -30264,7 +30583,7 @@
       "player_id": "al-okhdood-saud-salem",
       "season": "2026-27",
       "source": "transfermarkt_local",
-      "note": "Aggiornato in locale da Transfermarkt il 2026-12-17 10:56.",
+      "note": "Aggiornato in locale da Transfermarkt il 2026-12-18 17:21.",
       "other_matches": [
         {
           "date": "2026-08-18",
@@ -30708,7 +31027,7 @@
       "player_id": "al-okhdood-saud-salem",
       "season": "2025-26",
       "source": "transfermarkt_local",
-      "note": "Aggiornato in locale da Transfermarkt il 2026-12-17 10:56."
+      "note": "Aggiornato in locale da Transfermarkt il 2026-12-18 17:21."
     },
     "al-okhdood-saud-salem__2024-25": {
       "matches": [
@@ -31090,7 +31409,7 @@
       "player_id": "al-okhdood-saud-salem",
       "season": "2024-25",
       "source": "transfermarkt_local",
-      "note": "Aggiornato in locale da Transfermarkt il 2026-12-17 10:56."
+      "note": "Aggiornato in locale da Transfermarkt il 2026-12-18 17:21."
     }
   },
   "manual_minutes": {
